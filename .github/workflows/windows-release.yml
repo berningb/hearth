@@ -1,0 +1,70 @@
+name: Release Hearth for Windows
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hearth-windows-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: windows-2022
+    timeout-minutes: 105
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Prepare the isolated build environment
+        id: rust
+        shell: pwsh
+        run: |
+          rustup default stable
+          $rustHome = rustup show home
+          $version = rustc --version
+          if ($LASTEXITCODE) { throw 'Rust toolchain unavailable' }
+          "version=$version" >> $env:GITHUB_OUTPUT
+          New-Item -ItemType Directory -Force game/work/rustlocal | Out-Null
+          New-Item -ItemType Junction -Path game/work/rustlocal/rustup -Target $rustHome | Out-Null
+          npm ci --prefix game/assets/icons/painted --no-audit --no-fund
+
+      - uses: actions/cache@v4
+        with:
+          path: |
+            game/work/rustlocal/cargo/registry
+            game/target/release
+          key: windows-msvc-${{ steps.rust.outputs.version }}-${{ hashFiles('game/Cargo.lock', 'game/**/Cargo.toml') }}
+
+      - name: Verify and package Hearth
+        shell: pwsh
+        run: |
+          ./game/tools/verify.ps1 -Suite Build -CargoTimeoutSec 5400
+          ./game/tools/package.ps1 -Main
+          $hash = (Get-FileHash Hearth.exe -Algorithm SHA256).Hash
+          if ($hash -ne (Get-Content game/target/hearth-checks/verified.sha256)) {
+            throw 'Packaged executable does not match the verified build'
+          }
+          "HEARTH_HASH=$hash" >> $env:GITHUB_ENV
+
+      - name: Publish verified executable
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: |
+          $head = gh api "repos/$env:GITHUB_REPOSITORY/commits/main" --jq .sha
+          if ($LASTEXITCODE) { throw 'Could not verify the current main commit' }
+          if ($head -ne $env:GITHUB_SHA) {
+            Write-Host 'A newer commit is waiting to build. Skipping this release.'
+            exit 0
+          }
+          $tag = "windows-$env:GITHUB_RUN_NUMBER-$env:GITHUB_RUN_ATTEMPT"
+          $short = $head.Substring(0, 8)
+          $notes = "Windows build from $short. Download Hearth.exe and run it.`n`nSHA256: $env:HEARTH_HASH"
+          gh release create $tag ./Hearth.exe --target $head --latest --title "Hearth for Windows ($short)" --notes $notes
