@@ -18,6 +18,9 @@ jobs:
     runs-on: windows-2022
     timeout-minutes: 105
     steps:
+      - name: Preserve exact bytes for asset verification
+        run: git config --global core.autocrlf false
+
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
