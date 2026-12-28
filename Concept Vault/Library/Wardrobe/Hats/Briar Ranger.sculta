@@ -1,0 +1,8 @@
+units("m")
+villager_head_274935_BriarRanger0 = cyl(0.462,0.045,segs=12,z0=1.625) | move(0,0,0) | color(0.15294,0.28627,0.20784)
+villager_head_46814c_BriarRanger1 = cone(0.403,0.125,0.265,segs=12,z0=1.66) | move(0,0,0) | color(0.27451,0.50588,0.29804)
+villager_head_673926_BriarRanger2 = cone(0.401,0.37,0.046,segs=12,z0=1.67) | move(0,0,0) | color(0.40392,0.22353,0.14902)
+villager_head_ffc260_BriarRanger3 = box(0.085,0.04,0.091) | bevel(all,0.01,1) | rot(0,22,0) | move(0.27,0,1.82) | color(1.0,0.76078,0.37647)
+villager_head_e87243_BriarRanger4 = box(0.085,0.04,0.091) | bevel(all,0.01,1) | rot(0,22,0) | move(0.30300000000000005,0,1.87) | color(0.9098,0.44706,0.26275)
+villager_head_ffc260_BriarRanger5 = box(0.085,0.04,0.091) | bevel(all,0.01,1) | rot(0,22,0) | move(0.336,0,1.9200000000000002) | color(1.0,0.76078,0.37647)
+villager_head_e87243_BriarRanger6 = box(0.085,0.04,0.091) | bevel(all,0.01,1) | rot(0,22,0) | move(0.369,0,1.9700000000000002) | color(0.9098,0.44706,0.26275)

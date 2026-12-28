@@ -1,0 +1,11 @@
+{
+  "name": "Warden",
+  "gear": [
+    "helmet",
+    "chest",
+    "gloves",
+    "legs",
+    "boots"
+  ],
+  "coat": "#853327"
+}

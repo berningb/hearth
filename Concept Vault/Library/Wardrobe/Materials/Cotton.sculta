@@ -1,0 +1,5 @@
+units("m")
+villager_body_fff0c9_Cotton0 = box(0.45,0.317,0.098) | bevel(all,0.024,1) | move(0,0,0.044) | color(1.0,0.94118,0.78824)
+villager_body_e6cfab_Cotton1 = box(0.45,0.317,0.098) | bevel(all,0.024,1) | move(0,0,0.131) | color(0.90196,0.81176,0.67059)
+villager_body_fff6df_Cotton2 = box(0.45,0.317,0.098) | bevel(all,0.024,1) | move(0,0,0.21799999999999997) | color(1.0,0.96471,0.87451)
+villager_body_a5855f_Cotton3 = box(0.066,0.344,0.28) | bevel(all,0.013,1) | move(0,0,0.136) | color(0.64706,0.52157,0.37255)

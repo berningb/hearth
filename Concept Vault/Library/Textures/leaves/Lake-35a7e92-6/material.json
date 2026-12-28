@@ -1,0 +1,16 @@
+{
+  "category": "leaves",
+  "box": [
+    0.15937,
+    0.13333,
+    0.3625,
+    0.46667
+  ],
+  "reference": "library/Studies/Lake-35a7e92/Reference.png",
+  "suggestions": [
+    "leaves",
+    "clay tiles",
+    "wood planks"
+  ],
+  "file": "library/Textures/leaves/Lake-35a7e92-6/Albedo.png"
+}

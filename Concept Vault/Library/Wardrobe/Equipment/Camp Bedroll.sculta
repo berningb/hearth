@@ -1,0 +1,7 @@
+units("m")
+villager_body_673926_CampBedroll0 = box(0.067,0.093,0.456) | bevel(all,0.016,1) | move(-0.179,0.222,0.958) | color(0.40392,0.22353,0.14902)
+villager_body_673926_CampBedroll1 = box(0.067,0.093,0.456) | bevel(all,0.016,1) | move(0.179,0.222,0.958) | color(0.40392,0.22353,0.14902)
+villager_body_99543b_CampBedroll2 = box(0.483,0.176,0.33) | bevel(all,0.04,1) | move(0,0.304,0.819) | color(0.6,0.32941,0.23137)
+villager_body_499284_CampBedroll3 = cyl(.146,.714,segs=12) | rot(0,90,0) | move(0,.367,1.091) | color(0.28627,0.57255,0.51765)
+villager_body_673926_CampBedroll4 = cyl(.157,.065,segs=12) | rot(0,90,0) | move(-0.206,.367,1.091) | color(0.40392,0.22353,0.14902)
+villager_body_673926_CampBedroll5 = cyl(.157,.065,segs=12) | rot(0,90,0) | move(0.206,.367,1.091) | color(0.40392,0.22353,0.14902)

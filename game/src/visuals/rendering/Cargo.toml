@@ -1,0 +1,12 @@
+[package]
+name = "hearth-rendering"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+path = "lib.rs"
+
+[dependencies]
+bevy = { version = "0.16.1", default-features = false, features = ["bevy_core_pipeline", "bevy_pbr"] }
+gltf = { version = "1.4", default-features = false, features = ["utils", "names"] }

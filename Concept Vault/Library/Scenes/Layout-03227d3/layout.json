@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "kind": "crate"
+    },
+    {
+      "kind": "table",
+      "x": 2
+    }
+  ]
+}

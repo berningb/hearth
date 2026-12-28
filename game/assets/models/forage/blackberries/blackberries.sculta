@@ -1,0 +1,8 @@
+units("m")
+blackberries_302048_1 = box(.053,.056,.056) | bevel(all,.011,1) | move(0,0,.03) | color(.19,.13,.28)
+blackberries_533575_2 = box(.053,.057,.053) | bevel(all,.012,1) | move(-.024,-.005,.074) | color(.33,.21,.46)
+blackberries_291c42_3 = box(.053,.055,.055) | bevel(all,.012,1) | move(.024,.002,.074) | color(.16,.11,.26)
+blackberries_724c91_4 = box(.053,.054,.05) | bevel(all,.011,1) | move(.003,-.007,.117) | color(.45,.30,.57)
+blackberries_473060_5 = box(.048,.052,.049) | bevel(all,.011,1) | move(-.043,.006,.115) | color(.28,.19,.38)
+blackberries_533575_6 = box(.047,.051,.049) | bevel(all,.011,1) | move(.047,.007,.111) | color(.33,.21,.46)
+blackberries_7aaa40_7 = box(.103,.036,.017) | rot(0,12,26) | move(.002,.006,.145) | color(.48,.67,.25)

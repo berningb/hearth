@@ -1,0 +1,6 @@
+units("m")
+villager_head_693625_Imperial0 = box(0.13,0.053,0.044) | bevel(all,0.006,1) | rot(0,19,0) | move(-0.062,-0.287,1.324) | color(0.41176,0.21176,0.1451)
+villager_head_804027_Imperial1 = box(0.055,0.04,0.029) | bevel(all,0.004,1) | rot(0,37,0) | move(-0.137,-0.284,1.356) | color(0.50196,0.25098,0.15294)
+villager_head_693625_Imperial2 = box(0.13,0.053,0.044) | bevel(all,0.006,1) | rot(0,-19,0) | move(0.062,-0.287,1.324) | color(0.41176,0.21176,0.1451)
+villager_head_804027_Imperial3 = box(0.055,0.04,0.029) | bevel(all,0.004,1) | rot(0,-37,0) | move(0.137,-0.284,1.356) | color(0.50196,0.25098,0.15294)
+villager_head_693625_Imperial4 = box(0.098,0.084,0.106) | bevel(all,0.014,1) | rot(0,45,0) | move(0,-0.269,1.221) | color(0.41176,0.21176,0.1451)

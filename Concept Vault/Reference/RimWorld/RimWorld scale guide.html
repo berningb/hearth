@@ -1,0 +1,82 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>RimWorld field notes</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1040px;padding:4vw 5vw 90px;background:#edf1ee;color:#173d3b;font:17px/1.5 'Segoe UI',sans-serif}h1,h2{line-height:1.1;letter-spacing:-.035em}h1{font-size:clamp(36px,5vw,62px);margin:8px 0 24px}h2{font-size:32px;margin:44px 0 18px}h3{margin:24px 0 6px}p{max-width:74ch;margin:8px 0 16px}small,footer{font-size:14px}a{color:#11625d}nav{display:flex;gap:20px;flex-wrap:wrap}article{background:#153f40;color:#edf7eb;padding:24px;border-radius:12px;margin:18px 0;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:26px}canvas{width:100%;background:#214c4d}strong{color:#ffdc85}button,select{background:#fafbf7;color:#143b3a;padding:7px 12px;font:inherit;border:1px solid #658481;border-radius:6px;cursor:pointer}button:hover{background:#ffdc85}input{accent-color:#e9bd69;vertical-align:middle}input[type=range]{width:100%}label{display:block;margin:10px 0}table{border-collapse:collapse;width:100%;font-size:16px}td,th{border-bottom:1px solid #c0cfca;padding:8px 5px;text-align:left}li{margin-bottom:9px}output{display:block;color:#ffdc85;font-weight:600;font-size:21px;margin:12px 0}footer{margin-top:38px;border-top:2px solid #aec3bd;padding-top:14px}section{scroll-margin-top:15px}@media(max-width:680px){article{grid-template-columns:1fr;gap:12px;padding:16px}table{font-size:14px}td,th{padding:6px 2px}}
+</style>
+<small>RimWorld 1.7.5041 rev1065 · Local installation study</small>
+<h1>From floor plan to daily life</h1>
+<nav><a href="#build">Placement</a><a href="#day">Daily decisions</a><a href="#scale">Camera & assets</a><a href="#world">World map</a></nav>
+<section id=build><h2>What fits on the grid?</h2>
+<p>A bed occupies two cells. Its graphic has a square canvas four cells in area. Use the solid footprint to judge fit. The dashed outline shows how much room the artist has for the graphic, including transparent margins.</p>
+<article><canvas width=720 height=600 id=plan aria-label="Grid showing a movable footprint, its draw bounds and a fixed obstacle"></canvas><div>
+<label>Furniture <select id=item><option>Bed</option><option>Small table</option><option>Long table</option></select></label>
+<button id=rotate>Rotate 90°</button> <button id=reset>Center</button>
+<label>Column <input type=range min=1 max=12 value=6 id=x></label>
+<label>Row <input type=range min=1 max=10 value=5 id=y></label>
+<output id=status aria-live=polite></output><div id=dims></div>
+<p><small>Click the grid or move the sliders. This diagram checks the edge and brown obstacle only. It uses an illustrative anchor and centered canvas.</small></p></div></article>
+<h3>Building a wooden bed</h3>
+<ol><li><b>Check the site.</b> Rotation changes which cells are tested. Placement considers map edges, fog, terrain support, existing structures and blueprints, replacement rules and access to interaction cells. Certain objects add their own checks.</li>
+<li><b>Place a blueprint.</b> The plan records location, rotation, material and faction. A valid plan can still lack supplies or a qualified builder.</li>
+<li><b>Deliver materials.</b> A standard bed costs 45 units of the selected material. The blueprint becomes a frame that receives deliveries. Hauling and finishing are separate jobs, so different people can perform them.</li>
+<li><b>Find a builder.</b> The finishing job requires a supplied frame, a valid working position and an eligible worker. A blocking object can generate a clearing job first. The builder reserves the frame.</li>
+<li><b>Do the work.</b> The bed has 800 base work units. Progress depends on construction speed, elapsed ticks and a material factor. Success can produce a quality rating. Failure can destroy the frame and put a fresh blueprint at the same location.</li></ol>
+<p><b>Useful design choice</b> — Give a stalled plan a specific message such as “Waiting for 12 wood”, “No reachable work spot” or “Builder already assigned”. Each points to a different fix.</p></section>
+<section id=day><h2>How a colonist picks the next job</h2>
+<p>The default timetable gives Sleep from 22:00 to 06:00 and Anything for the other 16 hours. The timetable changes priorities. A separate work list determines which job the pawn tries when work wins.</p>
+<article><div><label>Hour assignment <select id=assignment><option>Anything</option><option>Work</option><option>Recreation</option><option>Sleep</option></select></label>
+<label>Rest remaining <span id=rv></span><input id=rest type=range value=65></label>
+<label>Recreation remaining <span id=jv></span><input id=joy type=range value=25></label>
+<label><input id=food type=checkbox> Hungry enough to seek food</label>
+<label><input id=jobs type=checkbox checked> Work available</label></div>
+<div><small>Next eligible activity in this example</small><output aria-live=polite id=winner></output><div id=scores></div><p><small>Four choices only. Assumes an able colonist after the first 5,000 ticks, with access to food, sleep and recreation when eligible. Scores are priorities, not probabilities.</small></p></div></article>
+<p>During Anything, recreation below 35% scores 6, ahead of work at 5.5. Rest below 30% scores 8. Eligible hunger scores 9.5, even above scheduled work at 9. If the highest choice cannot produce a valid job, the sorter tries another. A new score alone does not interrupt every ongoing action.</p>
+<p><b>A possible day.</b> At 06:00 a hungry builder eats. At 07:00 they haul wood and start a bed. A fire can pull them onto emergency work. Later they seek recreation when it falls below 35%. At 22:00 sleep gets priority if they can fall asleep. Only the timetable boundaries are fixed here.</p>
+<p>Queued orders, medical needs, emergencies, starvation and group duties have separate branches. The broader routine also checks clothing, inventory, dropped weapons and wandering. A single ranking table would miss these exceptions.</p></section><section id=scale><h2>How large is a cell?</h2>
+<p>The colony camera uses orthographic projection. Divide screen height by twice the camera size to get pixels per cell. Reset size is 24. At 1920 × 1080 that gives about 85⅓ × 48 cells, before interface panels cover the view.</p>
+<article><div><label>Screen height <select id=screenH><option>720</option><option selected>1080</option><option>1440</option><option>2160</option></select> px</label><label>Camera size <span id=sz></span><input type=range id=zoom min=7.2 max=60 step=.1 value=24></label><button id=normal>Reset zoom</button></div><div><output id=pixels></output><div id=view></div></div></article>
+<table><tr><th>North view</th><th>Footprint</th><th>Draw area</th><th>Texture px</th></tr>
+<tr><td>Bed</td><td>1 × 2</td><td>2 × 2</td><td>128 × 128</td></tr>
+<tr><td>Small table</td><td>2 × 2</td><td>4 × 4</td><td>256 × 256</td></tr>
+<tr><td>Long table</td><td>2 × 4</td><td>4 × 6</td><td>256 × 384</td></tr></table>
+<p>All three examples use 64 texture pixels per drawn cell. The long table has a separate 384 × 256 east view. The bed has north, south and east textures with matching masks. Directional graphics support mirroring. The visible silhouette can be smaller than the canvas.</p>
+<h3>What carries detail at a distance?</h3>
+<ul><li><b>People.</b> The sampled male body has 128 × 128 views facing north, east and south. The default human body mesh width is 1.5 cells, with life-stage overrides possible. The render tree handles separate parts such as head and body.</li>
+<li><b>Resources.</b> Wood uses three 64 × 64 graphics. The three-image stack rule distinguishes one item, a partial stack and a full stack. The player can estimate supply before reading a number.</li>
+<li><b>Plants.</b> Rice uses 64 × 64 textures and allows up to four meshes. Oak has 128 × 128 variants for growth, leaf loss and snow. Each state is still the same plant.</li>
+<li><b>Walls.</b> Four cardinal neighbor checks produce 16 possible connection patterns. The brick, plank and smooth wall texture sheets each measure 320 × 320.</li></ul>
+<h3>Rendering the colony</h3>
+<p>Map sections span 17 × 17 cells. The renderer flags affected layers for rebuilding when the map changes. Selected layers in ascending order include terrain, floors, filth, low plants, shadows, buildings, items, prone pawns, standing pawns, blueprints, weather, light and fog. A prone pawn and a standing pawn can therefore overlap objects differently.</p>
+</section><section id=world><h2>From colony to planet</h2>
+<p>The planet has its own camera and tile grid. A world object's default position combines the planet layer origin with its tile center. Terrain and hills have separate drawing layers. Temperate forest uses a 512 × 512 biome texture, mountains use 128 × 128 and the default settlement and caravan icons use 64 × 64. The caravan also has a separate expanding icon. These are texture dimensions, independent of the size of a settlement on the local map.</p>
+<h3>Where the texture budget goes</h3>
+<table><tr><th>Folder</th><th>Entries</th><th>Most frequent size</th></tr>
+<tr><td>Pawns</td><td>1,187</td><td>834 at 128 × 128</td></tr><tr><td>Buildings</td><td>674</td><td>212 at 64 × 64</td></tr><tr><td>Items</td><td>310</td><td>207 at 64 × 64</td></tr><tr><td>Plants</td><td>177</td><td>108 at 128 × 128</td></tr><tr><td>Terrain</td><td>44</td><td>27 at 1024 × 1024</td></tr><tr><td>World</td><td>80</td><td>55 at 64 × 64</td></tr></table>
+<p><a href="RimWorld%20texture%20sizes.csv">Full texture inventory (CSV)</a> · 3,404 split DDS entries in Assets.zip, including UI, masks and variants. Counts measure files. Compressed bytes measure archive storage.</p></section>
+<footer>Static inspection with Craft Anything 0.7.0 and ILSpy. Measurements come from DDS headers and Core XML. Key references include Buildings_Furniture.xml, Humanlike.xml, SubTrees_Misc.xml, CameraDriver, CameraMapConfig, Graphic_StackCount, GenConstruct, Frame, JobDriver_ConstructFinishFrame, Pawn_TimetableTracker and the food, rest, joy and work priority methods. Diagrams are original simplified explanations. No live play session or mod testing.</footer>
+<script>
+const el=id=>document.getElementById(id),num=id=>+el(id).value
+let turn=false
+function draw(){
+const c=el('plan').getContext('2d'),a=num('x')-1,b=num('y')-1
+let [w,h,u,v]=[[1,2,2,2],[2,2,4,4],[2,4,4,6]][el('item').selectedIndex]
+if(turn)[w,h,u,v]=[h,w,v,u]
+const edge=a+w>12||b+h>10,hit=a<10&&a+w>8&&b<7&&b+h>3
+c.clearRect(0,0,720,600)
+c.fillStyle='#a47554';c.fillRect(480,180,120,240)
+c.fillStyle=edge||hit?'#ea8976':'#85d4bc';c.fillRect(a*60,b*60,w*60,h*60)
+c.strokeStyle='#10393988';c.lineWidth=2
+for(let i=0;i<12;i++)for(let j=0;j<10;j++)c.strokeRect(i*60,j*60,60,60)
+c.strokeStyle='#ffdc85';c.lineWidth=5;c.setLineDash([12,8]);c.strokeRect((a+(w-u)/2)*60,(b+(h-v)/2)*60,u*60,v*60);c.setLineDash([])
+el('status').textContent=edge?'Outside the map':hit?'Blocked by obstacle':'Fits the grid'
+el('dims').textContent=w+' × '+h+' occupied · '+u+' × '+v+' drawn'
+let s=num('zoom'),p=num('screenH')/(2*s)
+el('sz').textContent=s;el('pixels').textContent=+p.toFixed(2)+' px per cell';el('view').textContent=+(2*s).toFixed(1)+' cells vertically · Bed canvas '+(2*p).toFixed(1)+' px wide'
+const i=el('assignment').selectedIndex,r=num('rest'),j=num('joy')
+el('rv').textContent=r+'%';el('jv').textContent=j+'%'
+const scores=[['Eat',el('food').checked?9.5:0],['Rest',i===3||i!==1&&r<30?8:0],['Recreation',j<[35,0,95,95][i]?[6,0,7,2][i]:0],['Work',el('jobs').checked?[5.5,9,2,3][i]:0]].sort((a,b)=>b[1]-a[1])
+el('winner').textContent=scores[0][1]?scores[0][0]:'Check other activities'
+el('scores').textContent=scores.map(([name,n])=>name+' '+n).join(' · ')
+}
+el('plan').onclick=e=>{const t=e.target.getBoundingClientRect();el('x').value=1+Math.floor(12*e.offsetX/t.width);el('y').value=1+Math.floor(10*e.offsetY/t.height);draw()}
+el('rotate').onclick=()=>{turn=!turn;draw()};el('reset').onclick=()=>{el('x').value=6;el('y').value=5;draw()};el('normal').onclick=()=>{el('zoom').value=24;draw()};document.oninput=draw;draw()
+</script></html>

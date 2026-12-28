@@ -1,0 +1,5 @@
+units("m")
+villager_body_904626_Leather0 = cyl(.081,.436,segs=10) | rot(0,90,0) | move(0,0.078, 0.081) | color(0.56471,0.27451,0.14902)
+villager_body_d8965b_Leather1 = cyl(.081,.436,segs=10) | rot(0,90,0) | move(0,-0.078, 0.081) | color(0.84706,0.58824,0.35686)
+villager_body_53291f_Leather2 = cyl(.081,.436,segs=10) | rot(0,90,0) | move(0,0, 0.211) | color(0.32549,0.16078,0.12157)
+villager_body_c89052_Leather3 = box(0.061,0.331,0.28) | bevel(all,0.02,1) | move(0,0,0.138) | color(0.78431,0.56471,0.32157)

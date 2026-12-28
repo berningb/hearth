@@ -1,0 +1,25 @@
+{
+  "name": "Orchard lane",
+  "items": [
+    {
+      "kind": "Orchard-aef525f",
+      "x": -3.0
+    },
+    {
+      "kind": "Town-villager-4b96355",
+      "x": -1.4
+    },
+    {
+      "kind": "Warden-13eb74f",
+      "x": 0.20000000000000018
+    },
+    {
+      "kind": "New-part-2cdb609",
+      "x": 1.8000000000000007
+    },
+    {
+      "kind": "Lake-1-0566892",
+      "x": 3.4000000000000004
+    }
+  ]
+}

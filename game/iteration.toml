@@ -1,0 +1,17 @@
+# Opt in with cargo build --config iteration.toml. Reuse normal dev dependencies.
+[profile.dev.package.hearth-trials]
+opt-level = 1
+[profile.dev.package.hearth-simulation]
+opt-level = 1
+[profile.dev.package.hearth-rendering]
+opt-level = 1
+[profile.dev.package.hearth-ui]
+opt-level = 1
+[profile.dev.package.hearth-embedded]
+opt-level = 1
+[profile.dev.package.hearth-materials]
+opt-level = 1
+[profile.dev.package.hearth-fixtures]
+opt-level = 1
+[profile.dev.package.hearth-goods]
+opt-level = 1

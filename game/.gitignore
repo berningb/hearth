@@ -1,0 +1,6 @@
+/target/
+/work/
+/yard*.png
+/*.png
+/*.log
+__pycache__/

@@ -1,0 +1,156 @@
+﻿Definition,Matches weapon predicate,Equipment type,Turret gun,Verbs,Default projectiles,Ranges,Burst sizes,Fuel per shot,Resource or turret components,Ancestor templates,Source
+AlphaThrumboHorn,1,Primary,,,,,,,,ResourceBase > ResourceVerbBase,Odyssey/Defs/ThingDefs_Items/Items_Exotic.xml
+Apparel_ArmorCataphractPhoenix,0,,,Verb_LaunchProjectileStatic,Proj_GrenadePhoenixFire,14.9,,,CompProperties_ApparelReloadable,ApparelNoQualityBase > ApparelBase > ArmorMachineableBase > ApparelArmorCataphractBase,Royalty/Defs/ThingDefs_Misc/Apparel_Various.xml
+Apparel_ArmorLocust,0,,,Verb_Jump,,,,,CompProperties_ApparelReloadable,ApparelNoQualityBase > ApparelBase > ArmorMachineableBase > ApparelArmorReconBase,Royalty/Defs/ThingDefs_Misc/Apparel_Various.xml
+Apparel_ArmorMarineGrenadier,0,,,Verb_LaunchProjectileStatic,Proj_GrenadierGrenade,12.9,,,CompProperties_ApparelReloadable,ApparelNoQualityBase > ApparelBase > ArmorMachineableBase > ApparelArmorPowerBase,Royalty/Defs/ThingDefs_Misc/Apparel_Various.xml
+Apparel_BiomutationLance,0,,,Verb_CastTargetEffectBiomutationLance,,25.9,,,CompProperties_ApparelReloadable,ApparelNoQualityBase,Anomaly/Defs/ThingDefs_Misc/Apparel_Utility.xml
+Apparel_DeadlifePack,0,,,Verb_LaunchProjectileStatic,Grenade_Deadlife,23.9,1,,CompProperties_ApparelVerbOwnerCharged,ApparelNoQualityBase,Anomaly/Defs/ThingDefs_Misc/Apparel_Packs.xml
+Apparel_DisruptorFlarePack,0,,,Verb_LaunchProjectileStaticPsychic,Grenade_DisruptorFlare,22.9,1,,CompProperties_ApparelReloadable,ApparelNoQualityBase,Anomaly/Defs/ThingDefs_Misc/Apparel_Packs.xml
+Apparel_FirefoampopPack,0,,,Verb_FirefoamPop,,,,,CompProperties_ApparelReloadable,ApparelNoQualityBase,Core/Defs/ThingDefs_Misc/Apparel_Packs.xml
+Apparel_PackBroadshield,0,,,Verb_DeployBroadshield,,,,,CompProperties_ApparelReloadable,ApparelNoQualityBase,Royalty/Defs/ThingDefs_Misc/Apparel_Packs.xml
+Apparel_PackHunter,0,,,Verb_LaunchProjectileStaticOneUse,Grenade_HunterPack,20.9,1,,CompProperties_ApparelVerbOwnerCharged,ApparelNoQualityBase,Odyssey/Defs/ThingDefs_Misc/Apparel_Packs.xml
+Apparel_PackJump,0,,,Verb_Jump,,,,,CompProperties_ApparelReloadable,ApparelNoQualityBase > ApparelBase,Royalty/Defs/ThingDefs_Misc/Apparel_Packs.xml
+Apparel_PackTox,0,,,Verb_DeployToxPack,,,,,CompProperties_ApparelReloadable,ApparelNoQualityBase,Biotech/Defs/ThingDefs_Misc/Apparel_Packs.xml
+Apparel_PackTurret,0,,,Verb_LaunchProjectileStaticOneUse,Grenade_TurretPack,22.9,1,,CompProperties_ApparelVerbOwnerCharged,ApparelNoQualityBase,Anomaly/Defs/ThingDefs_Misc/Apparel_Packs.xml
+Apparel_PsychicInsanityLance,0,,,Verb_CastTargetEffectLances,,41.9,,,CompProperties_ApparelReloadable,ApparelNoQualityBase,Core/Defs/ThingDefs_Misc/Apparel_Utility.xml
+Apparel_PsychicShockLance,0,,,Verb_CastTargetEffectLances,,41.9,,,CompProperties_ApparelReloadable,ApparelNoQualityBase,Core/Defs/ThingDefs_Misc/Apparel_Utility.xml
+Apparel_ShardPsychicInsanityLance,0,,,Verb_CastTargetEffectLances,,16.9,,,CompProperties_ApparelReloadable,ApparelNoQualityBase,Anomaly/Defs/ThingDefs_Misc/Apparel_Utility.xml
+Apparel_ShardPsychicShockLance,0,,,Verb_CastTargetEffectLances,,16.9,,,CompProperties_ApparelReloadable,ApparelNoQualityBase,Anomaly/Defs/ThingDefs_Misc/Apparel_Utility.xml
+Apparel_SmokepopBelt,0,,,Verb_Smokepop,,,,,CompProperties_ApparelReloadable,ApparelNoQualityBase > ApparelBase,Core/Defs/ThingDefs_Misc/Apparel_Packs.xml
+Artillery_AutoMortar,1,Primary,,Verb_Shoot,Bullet_Shell_HighExplosive,500,1,,,BaseWeapon > BaseWeaponTurret > BaseArtilleryWeapon,Core/Defs/ThingDefs_Buildings/Buildings_Mech_Turrets.xml
+Artillery_Mortar,1,Primary,,Verb_Shoot,,500,1,1,CompProperties_ChangeableProjectile,BaseWeapon > BaseWeaponTurret > BaseArtilleryWeapon,Core/Defs/ThingDefs_Buildings/Buildings_Security_Turrets.xml
+AtmosphericHeater,0,,,,,,,,CompProperties_Refuelable,BuildingBase,Anomaly/Defs/ThingDefs_Buildings/Buildings_Misc.xml
+Autobong,0,,,,,,,,CompProperties_Refuelable,BuildingBase,Ideology/Defs/ThingDefs_Buildings/Buildings_Misc.xml
+Beer,1,Primary,,,,,,,,DrugBase,Core/Defs/Drugs/Alcohol_Beer.xml
+BioferriteGenerator,0,,,,,,,,CompProperties_Refuelable,BuildingBase,Anomaly/Defs/ThingDefs_Buildings/Buildings_Power.xml
+Bow_Great,1,Primary,,Verb_Shoot,Arrow_Great,29.9,,,,BaseWeapon > BaseWeaponNeolithic,Core/Defs/ThingDefs_Misc/Weapons/RangedNeolithic.xml
+Bow_Great_Unique,1,Primary,,Verb_Shoot,Arrow_Great,29.9,,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseWeaponNeolithic > Bow_Great,Odyssey/Defs/ThingDefs_Items/Weapons_Unique.xml
+Bow_Recurve,1,Primary,,Verb_Shoot,Arrow_Recurve,25.9,,,,BaseWeapon > BaseWeaponNeolithic,Core/Defs/ThingDefs_Misc/Weapons/RangedNeolithic.xml
+Bow_Short,1,Primary,,Verb_Shoot,Arrow_Short,22.9,,,,BaseWeapon > BaseWeaponNeolithic,Core/Defs/ThingDefs_Misc/Weapons/RangedNeolithic.xml
+Brazier,0,,,,,,,,CompProperties_Refuelable,BuildingBase > FurnitureBase,Royalty/Defs/ThingDefs_Buildings/Buildings_Furniture.xml
+Campfire,0,,,,,,,,CompProperties_Refuelable,BuildingBase,Core/Defs/ThingDefs_Buildings/Buildings_Temperature.xml
+ChemfuelPoweredGenerator,0,,,,,,,,CompProperties_Refuelable,BuildingBase,Core/Defs/ThingDefs_Buildings/Buildings_Power.xml
+ChemfuelTank,0,,,,,,,,CompProperties_Refuelable,BuildingBase > GravshipComponentBase > FuelTankBase,Odyssey/Defs/ThingDefs_Buildings/Buildings_Gravship.xml
+DarklightBrazier,0,,,,,,,,CompProperties_Refuelable,BuildingBase > FurnitureBase > Brazier,Royalty/Defs/ThingDefs_Buildings/Buildings_Furniture.xml
+Darktorch,0,,,,,,,,CompProperties_Refuelable,BuildingBase > TorchBase > TorchLamp,Ideology/Defs/ThingDefs_Buildings/Buildings_Ideo.xml
+DarktorchFungus,0,,,,,,,,CompProperties_Refuelable,BuildingBase > TorchBase > TorchLamp,Ideology/Defs/ThingDefs_Buildings/Buildings_Ideo.xml
+ElephantTusk,1,Primary,,,,,,,,ResourceBase > ResourceVerbBase,Core/Defs/ThingDefs_Items/Items_Exotic.xml
+Flamebow,1,Primary,,Verb_Shoot,Proj_FireArrow,22.9,,,,BaseWeapon > BaseWeaponNeolithic,Biotech/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+FleshmassSpitter,0,,,Verb_Shoot,Bullet_Shell_AcidSpit,41.9,1,,,BuildingNaturalBase,Anomaly/Defs/ThingDefs_Buildings/Buildings_Fleshmass.xml
+FueledSmithy,0,,,,,,,,CompProperties_Refuelable,BuildingBase > BenchBase,Core/Defs/ThingDefs_Buildings/Buildings_Production.xml
+FueledStove,0,,,,,,,,CompProperties_Refuelable,BuildingBase > BenchBase,Core/Defs/ThingDefs_Buildings/Buildings_Production.xml
+GlucosoidPump,0,,,,,,,,CompProperties_Refuelable,BuildingBase > DeathrestBuildingBase > DeathrestBuildingHemogenFueled,Biotech/Defs/ThingDefs_Buildings/Buildings_Deathrest.xml
+Gun_AncientArmoredTurret,1,Primary,,Verb_Shoot,Bullet_AncientArmoredTurret,36.9,3,,,BaseWeapon > BaseWeaponTurret,Odyssey/Defs/ThingDefs_Buildings/Buildings_Security_Turrets.xml
+Gun_AssaultRifle,1,Primary,,Verb_Shoot,Bullet_AssaultRifle,30.9,3,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_AssaultRifle_Unique,1,Primary,,Verb_Shoot,Bullet_AssaultRifle,30.9,3,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun > Gun_AssaultRifle,Odyssey/Defs/ThingDefs_Items/Weapons_Unique.xml
+Gun_AutocannonTurret,1,Primary,,Verb_Shoot,Bullet_AutocannonTurret,32.9,3,1,,BaseWeapon > BaseWeaponTurret,Core/Defs/ThingDefs_Buildings/Buildings_Security_Turrets.xml
+Gun_Autopistol,1,Primary,,Verb_Shoot,Bullet_Autopistol,25.9,,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_BeamGraser,1,Primary,,Verb_ShootBeam,,24.9,5,,,BaseWeapon > BaseGun,Biotech/Defs/ThingDefs_Misc/Weapons/RangedMechanoid_Medium.xml
+Gun_BeamRepeater,1,Primary,,Verb_Shoot,Bullet_BeamRepeater,21.9,30,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Odyssey/Defs/ThingDefs_Misc/Weapons/Ranged_Spacer.xml
+Gun_BeamRepeater_Unique,1,Primary,,Verb_Shoot,Bullet_BeamRepeater,21.9,30,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun > Gun_BeamRepeater,Odyssey/Defs/ThingDefs_Items/Weapons_Unique.xml
+Gun_BoltActionRifle,1,Primary,,Verb_Shoot,Bullet_BoltActionRifle,36.9,,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_BoltActionRifle_Unique,1,Primary,,Verb_Shoot,Bullet_BoltActionRifle,36.9,,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun > Gun_BoltActionRifle,Odyssey/Defs/ThingDefs_Items/Weapons_Unique.xml
+Gun_ChainShotgun,1,Primary,,Verb_Shoot,Bullet_Shotgun,12.9,3,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_ChainShotgun_Unique,1,Primary,,Verb_Shoot,Bullet_Shotgun,12.9,3,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun > Gun_ChainShotgun,Odyssey/Defs/ThingDefs_Items/Weapons_Unique.xml
+Gun_ChargeBlasterHeavy,1,Primary,,Verb_Shoot,Bullet_ChargeBlasterHeavy,26.9,24,,,BaseWeapon > BaseGun > Gun_ChargeBlasterHeavyBase,Core/Defs/ThingDefs_Misc/Weapons/RangedMechanoid.xml
+Gun_ChargeBlasterHeavyTurret,1,Primary,,Verb_Shoot,Bullet_ChargeBlasterHeavy,45.9,9,,,BaseWeapon > BaseGun > Gun_ChargeBlasterHeavyBase,Core/Defs/ThingDefs_Buildings/Buildings_Mech_Turrets.xml
+Gun_ChargeBlasterTurret,1,Primary,,Verb_Shoot,Bullet_ChargeBlasterHeavy,44.9,,,,BaseWeapon > BaseWeaponTurret,Biotech/Defs/ThingDefs_Races/Races_Mechanoids_SuperHeavy.xml
+Gun_ChargeLance,1,Primary,,Verb_Shoot,Bullet_ChargeLance,32.9,,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedSpacer.xml
+Gun_ChargeLance_Unique,1,Primary,,Verb_Shoot,Bullet_ChargeLance,32.9,,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun > Gun_ChargeLance,Odyssey/Defs/ThingDefs_Items/Weapons_Unique.xml
+Gun_ChargeRifle,1,Primary,,Verb_Shoot,Bullet_ChargeRifle,27.9,3,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedSpacer.xml
+Gun_ChargeRifle_Unique,1,Primary,,Verb_Shoot,Bullet_ChargeRifle,27.9,3,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun > Gun_ChargeRifle,Odyssey/Defs/ThingDefs_Items/Weapons_Unique.xml
+Gun_DoomsdayRocket,1,Primary,,Verb_ShootOneUse,Bullet_DoomsdayRocket,35.9,1,,,BaseWeapon > BaseGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrialConsumable.xml
+Gun_EmpLauncher,1,Primary,,Verb_Shoot,Bullet_EMPLauncher,23.9,1,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_HeavySMG,1,Primary,,Verb_Shoot,Bullet_HeavySMG,22.9,3,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_HeavySMG_Unique,1,Primary,,Verb_Shoot,Bullet_HeavySMG,22.9,3,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun > Gun_HeavySMG,Odyssey/Defs/ThingDefs_Items/Weapons_Unique.xml
+Gun_HellcatRifle,1,Primary,,Verb_Shoot,Bullet_HellcatRifle,26.9,3,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Anomaly/Defs/ThingDefs_Misc/Weapons/Weapons_Ranged.xml
+Gun_HellcatRifle_Unique,1,Primary,,Verb_Shoot,Bullet_HellcatRifle,26.9,3,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun > Gun_HellcatRifle,Odyssey/Defs/ThingDefs_Items/Weapons_Unique.xml
+Gun_HellsphereCannon,1,Primary,,Verb_Shoot,Bullet_HellsphereCannonGun,18.9,1,,,BaseWeapon > BaseGun,Biotech/Defs/ThingDefs_Misc/Weapons/RangedMechanoid_Heavy.xml
+Gun_IncendiaryLauncher,1,Primary,,Verb_Shoot,Bullet_IncendiaryLauncher,23.9,1,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_Incinerator,1,Primary,,Verb_ArcSprayIncinerator,,15.9,20,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Anomaly/Defs/ThingDefs_Misc/Weapons/Weapons_Ranged.xml
+Gun_InfernoCannon,1,Primary,,Verb_Shoot,Bullet_InfernoCannon,26.9,1,,,BaseWeapon > BaseGun > Gun_InfernoCannonBase,Core/Defs/ThingDefs_Misc/Weapons/RangedMechanoid.xml
+Gun_InfernoCannonTurret,1,Primary,,Verb_Shoot,Bullet_InfernoCannon,45.9,1,,,BaseWeapon > BaseGun > Gun_InfernoCannonBase,Core/Defs/ThingDefs_Buildings/Buildings_Mech_Turrets.xml
+Gun_LMG,1,Primary,,Verb_Shoot,Bullet_LMG,25.9,6,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_LMG_Unique,1,Primary,,Verb_Shoot,Bullet_LMG,25.9,6,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun > Gun_LMG,Odyssey/Defs/ThingDefs_Items/Weapons_Unique.xml
+Gun_MachinePistol,1,Primary,,Verb_Shoot,Bullet_MachinePistol,19.9,3,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_MiniFlameblaster,1,Primary,,Verb_SpewFire,,4.9,10,,,BaseWeapon > BaseGun > LightMechanoidGun > LightMechanoidGunRanged,Biotech/Defs/ThingDefs_Misc/Weapons/RangedMechanoid_Light.xml
+Gun_MiniShotgun,1,Primary,,Verb_Shoot,Bullet_MiniShotgun,12.9,1,,,BaseWeapon > BaseGun > LightMechanoidGun > LightMechanoidGunRanged,Biotech/Defs/ThingDefs_Misc/Weapons/RangedMechanoid_Light.xml
+Gun_MiniTurret,1,Primary,,Verb_Shoot,Bullet_MiniTurret,28.9,2,1,,BaseWeapon > BaseWeaponTurret,Core/Defs/ThingDefs_Buildings/Buildings_Security_Turrets.xml
+Gun_MiniTurretMech,1,Primary,,Verb_Shoot,Bullet_MiniSlug,45.9,1,,,BaseWeapon > BaseWeaponTurret,Core/Defs/ThingDefs_Buildings/Buildings_Mech.xml
+Gun_Minigun,1,Primary,,Verb_Shoot,Bullet_Minigun,30.9,25,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_Minigun_Unique,1,Primary,,Verb_Shoot,Bullet_Minigun,30.9,25,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun > Gun_Minigun,Odyssey/Defs/ThingDefs_Items/Weapons_Unique.xml
+Gun_Needle,1,Primary,,Verb_Shoot,Bullet_NeedleGun,44.9,,,,BaseWeapon > BaseGun,Core/Defs/ThingDefs_Misc/Weapons/RangedMechanoid.xml
+Gun_NeedleLauncher,1,Primary,,Verb_Shoot,Bullet_NeedleGun,24.9,,,,BaseWeapon > BaseGun > NeedleGunBase,Biotech/Defs/ThingDefs_Misc/Weapons/RangedMechanoid_Medium.xml
+Gun_PumpShotgun,1,Primary,,Verb_Shoot,Bullet_Shotgun,15.9,,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_Revolver,1,Primary,,Verb_Shoot,Bullet_Revolver,25.9,,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_Revolver_Unique,1,Primary,,Verb_Shoot,Bullet_Revolver,25.9,,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun > Gun_Revolver,Odyssey/Defs/ThingDefs_Items/Weapons_Unique.xml
+Gun_RocketswarmLauncher,1,Primary,,Verb_Shoot,Proj_Rocket,29.9,12,1,,BaseWeapon > BaseWeaponTurret,Core/Defs/ThingDefs_Buildings/Buildings_Security_Turrets.xml
+Gun_Scattergun,1,Primary,,Verb_Shoot,Bullet_Scattergun,19.9,1,,,BaseWeapon > BaseGun,Odyssey/Defs/ThingDefs_Misc/Weapons/Ranged_Spacer.xml
+Gun_Slugthrower,1,Primary,,Verb_Shoot,Bullet_Slugthrower,19.9,1,,,BaseWeapon > BaseGun > LightMechanoidGun > LightMechanoidGunRanged,Biotech/Defs/ThingDefs_Misc/Weapons/RangedMechanoid_Light.xml
+Gun_SmokeLauncher,1,Primary,,Verb_Shoot,Bullet_SmokeLauncher,23.9,1,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_SniperRifle,1,Primary,,Verb_Shoot,Bullet_SniperRifle,44.9,,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_SniperRifle_Unique,1,Primary,,Verb_Shoot,Bullet_SniperRifle,44.9,,,CompProperties_EquippableAbilityReloadable,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun > Gun_SniperRifle,Odyssey/Defs/ThingDefs_Items/Weapons_Unique.xml
+Gun_Spiner,1,Primary,,Verb_Shoot,Bullet_Spiner,6.9,1,,,BaseWeapon > BaseGun > LightMechanoidGun > LightMechanoidGunRanged,Biotech/Defs/ThingDefs_Misc/Weapons/RangedMechanoid_Light.xml
+Gun_TacticalTurret,1,Primary,,Verb_Shoot,Bullet_TacticalTurret,19.9,2,1,,BaseWeapon > BaseWeaponTurret,Anomaly/Defs/ThingDefs_Buildings/Buildings_Misc.xml
+Gun_ThumpCannon,1,Primary,,Verb_Shoot,Bullet_ThumpCannon,24.9,,,,BaseWeapon > BaseGun,Core/Defs/ThingDefs_Misc/Weapons/Weapons_Breach.xml
+Gun_ToxbombLauncher,1,Primary,,Verb_Shoot,Bullet_ToxbombLauncher,23.9,1,,,BaseWeapon > BaseGun > BaseGunWithQuality > BaseMakeableGun > BaseHumanMakeableGun,Biotech/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+Gun_ToxicNeedle,1,Primary,,Verb_Shoot,Bullet_ToxicNeedleGun,44.9,,,,BaseWeapon > BaseGun,Biotech/Defs/ThingDefs_Misc/Weapons/RangedMechanoid_Medium.xml
+Gun_TripleRocket,1,Primary,,Verb_ShootOneUse,Bullet_Rocket,35.9,3,,,BaseWeapon > BaseGun,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrialConsumable.xml
+Gun_TurretFoam,1,Primary,,Verb_ArcSprayProjectile,Proj_Foam,19.9,41,,,BaseWeapon > BaseWeaponTurret,Core/Defs/ThingDefs_Buildings/Buildings_Security_Turrets.xml
+Gun_TurretSniper,1,Primary,,Verb_Shoot,Bullet_TurretSniper,45.9,1,1,,BaseWeapon > BaseWeaponTurret,Core/Defs/ThingDefs_Buildings/Buildings_Security_Turrets.xml
+HemogenAmplifier,0,,,,,,,,CompProperties_Refuelable,BuildingBase > DeathrestBuildingBase > DeathrestBuildingHemogenFueled,Biotech/Defs/ThingDefs_Buildings/Buildings_Deathrest.xml
+Hemopump,0,,,,,,,,CompProperties_Refuelable,BuildingBase > DeathrestBuildingBase > DeathrestBuildingHemogenFueled,Biotech/Defs/ThingDefs_Buildings/Buildings_Deathrest.xml
+LargeChemfuelTank,0,,,,,,,,CompProperties_Refuelable,BuildingBase > GravshipComponentBase > FuelTankBase,Odyssey/Defs/ThingDefs_Buildings/Buildings_Gravship.xml
+MastodonTusk,1,Primary,,,,,,,,ResourceBase > ResourceVerbBase,Odyssey/Defs/ThingDefs_Items/Items_Exotic.xml
+Mech_Centurion,0,,,,,,,,CompProperties_TurretGun,BasePawn > BaseMechanoid > HeavyMechanoid > SuperHeavyMechanoid,Biotech/Defs/ThingDefs_Races/Races_Mechanoids_SuperHeavy.xml
+Mech_Diabolus,0,,,,,,,,CompProperties_TurretGun,BasePawn > BaseMechanoid > HeavyMechanoid > SuperHeavyMechanoid,Biotech/Defs/ThingDefs_Races/Races_Mechanoids_SuperHeavy.xml
+Mech_Warqueen,0,,,,,,,,CompProperties_TurretGun,BasePawn > BaseMechanoid > HeavyMechanoid > SuperHeavyMechanoid,Biotech/Defs/ThingDefs_Races/Races_Mechanoids_SuperHeavy.xml
+MeleeWeapon_Axe,1,Primary,,,,,,,,BaseWeapon > BaseMeleeWeapon > BaseMeleeWeapon_Sharp > BaseMeleeWeapon_Sharp_Quality,Royalty/Defs/ThingDefs_Misc/Weapons/MeleeMedieval.xml
+MeleeWeapon_BreachAxe,1,Primary,,,,,,,,BaseWeapon > BaseMeleeWeapon > BaseMeleeWeapon_Sharp > BaseMeleeWeapon_Blunt_Quality,Core/Defs/ThingDefs_Misc/Weapons/Breach.xml
+MeleeWeapon_Club,1,Primary,,,,,,,,BaseWeapon > BaseMeleeWeapon > BaseMeleeWeapon_Blunt,Core/Defs/ThingDefs_Misc/Weapons/MeleeNeolithic.xml
+MeleeWeapon_Gladius,1,Primary,,,,,,,,BaseWeapon > BaseMeleeWeapon > BaseMeleeWeapon_Sharp > BaseMeleeWeapon_Sharp_Quality,Core/Defs/ThingDefs_Misc/Weapons/MeleeMedieval.xml
+MeleeWeapon_Ikwa,1,Primary,,,,,,,,BaseWeapon > BaseMeleeWeapon > BaseMeleeWeapon_Sharp > BaseMeleeWeapon_Sharp_Quality,Core/Defs/ThingDefs_Misc/Weapons/MeleeNeolithic.xml
+MeleeWeapon_Knife,1,Primary,,,,,,,,BaseWeapon > BaseMeleeWeapon > BaseMeleeWeapon_Sharp > BaseMeleeWeapon_Sharp_Quality,Core/Defs/ThingDefs_Misc/Weapons/MeleeNeolithic.xml
+MeleeWeapon_LongSword,1,Primary,,,,,,,,BaseWeapon > BaseMeleeWeapon > BaseMeleeWeapon_Sharp > BaseMeleeWeapon_Sharp_Quality,Core/Defs/ThingDefs_Misc/Weapons/MeleeMedieval.xml
+MeleeWeapon_Mace,1,Primary,,,,,,,,BaseWeapon > BaseMeleeWeapon > BaseMeleeWeapon_Sharp > BaseMeleeWeapon_Blunt_Quality,Core/Defs/ThingDefs_Misc/Weapons/MeleeMedieval.xml
+MeleeWeapon_MonoSword,1,Primary,,,,,,,,BaseWeapon > MeleeWeaponUltratech,Royalty/Defs/ThingDefs_Misc/Weapons/MeleeUltratech.xml
+MeleeWeapon_MonoSwordBladelink,1,Primary,,,,,,,,BaseWeapon > BaseWeapon_Bladelink,Royalty/Defs/ThingDefs_Misc/Weapons/MeleeBladelink.xml
+MeleeWeapon_PlasmaSword,1,Primary,,,,,,,,BaseWeapon > MeleeWeaponUltratech,Royalty/Defs/ThingDefs_Misc/Weapons/MeleeUltratech.xml
+MeleeWeapon_PlasmaSwordBladelink,1,Primary,,,,,,,,BaseWeapon > BaseWeapon_Bladelink,Royalty/Defs/ThingDefs_Misc/Weapons/MeleeBladelink.xml
+MeleeWeapon_PsyfocusStaff,1,Primary,,,,,,,,BaseWeapon > BasePsychicWeaponMelee,Royalty/Defs/ThingDefs_Misc/Weapons/PsychicWeapons.xml
+MeleeWeapon_Spear,1,Primary,,,,,,,,BaseWeapon > BaseMeleeWeapon > BaseMeleeWeapon_Sharp > BaseMeleeWeapon_Sharp_Quality,Core/Defs/ThingDefs_Misc/Weapons/MeleeNeolithic.xml
+MeleeWeapon_Warhammer,1,Primary,,,,,,,,BaseWeapon > BaseMeleeWeapon > BaseMeleeWeapon_Sharp > BaseMeleeWeapon_Blunt_Quality,Royalty/Defs/ThingDefs_Misc/Weapons/MeleeMedieval.xml
+MeleeWeapon_ZeusHammerBladelink,1,Primary,,,,,,,,BaseWeapon > BaseWeapon_Bladelink,Royalty/Defs/ThingDefs_Misc/Weapons/MeleeBladelink.xml
+MeleeWeapon_Zeushammer,1,Primary,,,,,,,,BaseWeapon > MeleeWeaponUltratech,Royalty/Defs/ThingDefs_Misc/Weapons/MeleeUltratech.xml
+NerveSpiker,1,Primary,,Verb_Shoot,NerveSpiker_Spike,29.9,,,,BaseWeapon,Anomaly/Defs/ThingDefs_Misc/Weapons/Weapons_RangedHoraxian.xml
+OrbitalTargeterBombardment,0,,,Verb_Bombardment,,44.9,1,,CompProperties_ApparelReloadable,ApparelNoQualityBase > OrbitalUtilityBase,Core/Defs/ThingDefs_Misc/Weapons/RangedSpecial.xml
+OrbitalTargeterMechCluster,0,,,Verb_MechCluster,,44.9,1,,CompProperties_ApparelReloadable,ApparelNoQualityBase > OrbitalUtilityBase,Royalty/Defs/ThingDefs_Misc/Weapons/OrbitalWeapons.xml
+OrbitalTargeterPowerBeam,0,,,Verb_PowerBeam,,44.9,1,,CompProperties_ApparelReloadable,ApparelNoQualityBase > OrbitalUtilityBase,Core/Defs/ThingDefs_Misc/Weapons/RangedSpecial.xml
+PassengerShuttle,0,,,,,,,,CompProperties_Refuelable,BuildingBase,Odyssey/Defs/ThingDefs_Buildings/Buildings_Misc.xml
+PassiveCooler,0,,,,,,,,CompProperties_Refuelable,BuildingBase,Core/Defs/ThingDefs_Buildings/Buildings_Temperature.xml
+Pila,1,Primary,,Verb_Shoot,Pilum_Thrown,18.9,,,,BaseWeapon > BaseWeaponNeolithic,Core/Defs/ThingDefs_Misc/Weapons/RangedNeolithic.xml
+PodLauncher,0,,,,,,,,CompProperties_Refuelable,BuildingBase,Core/Defs/ThingDefs_Buildings/Buildings_Misc.xml
+PsychofluidPump,0,,,,,,,,CompProperties_Refuelable,BuildingBase > DeathrestBuildingBase > DeathrestBuildingHemogenFueled,Biotech/Defs/ThingDefs_Buildings/Buildings_Deathrest.xml
+SanguphageMeetingTorch,0,,,,,,,,CompProperties_Refuelable,BuildingBase > TorchBase > TorchLamp,Biotech/Defs/ThingDefs_Buildings/Buildings_Misc.xml
+ThrumboHorn,1,Primary,,,,,,,,ResourceBase > ResourceVerbBase,Core/Defs/ThingDefs_Items/Items_Exotic.xml
+TorchLamp,0,,,,,,,,CompProperties_Refuelable,BuildingBase > TorchBase,Core/Defs/ThingDefs_Buildings/Buildings_Furniture.xml
+TorchWallLamp,0,,,,,,,,CompProperties_Refuelable,BuildingBase > TorchBase > TorchLamp,Core/Defs/ThingDefs_Buildings/Buildings_Furniture.xml
+TornadoGenerator,0,,,Verb_Spawn,,44.9,1,,CompProperties_ApparelReloadable,ApparelNoQualityBase > OrbitalUtilityBase,Core/Defs/ThingDefs_Misc/Weapons/RangedSpecial.xml
+Turret_AncientArmoredTurret,0,,Gun_AncientArmoredTurret,,,,,,,BuildingBase,Odyssey/Defs/ThingDefs_Buildings/Buildings_Security_Turrets.xml
+Turret_AutoChargeBlaster,0,,Gun_ChargeBlasterHeavyTurret,,,,,,,BuildingBase,Core/Defs/ThingDefs_Buildings/Buildings_Mech_Turrets.xml
+Turret_AutoInferno,0,,Gun_InfernoCannonTurret,,,,,,,BuildingBase,Core/Defs/ThingDefs_Buildings/Buildings_Mech_Turrets.xml
+Turret_AutoMiniTurret,0,,Gun_MiniTurretMech,,,,,,,BuildingBase,Core/Defs/ThingDefs_Buildings/Buildings_Mech.xml
+Turret_AutoMortar,0,,Artillery_AutoMortar,,,,,,,BuildingBase,Core/Defs/ThingDefs_Buildings/Buildings_Mech_Turrets.xml
+Turret_Autocannon,0,,Gun_AutocannonTurret,,,,,,CompProperties_Refuelable,BuildingBase > AutocannonTurret,Core/Defs/ThingDefs_Buildings/Buildings_Security_Turrets.xml
+Turret_FoamTurret,0,,Gun_TurretFoam,,,,,,CompProperties_Refuelable,BuildingBase,Core/Defs/ThingDefs_Buildings/Buildings_Security_Turrets.xml
+Turret_MiniTurret,0,,Gun_MiniTurret,,,,,,CompProperties_Refuelable,BuildingBase,Core/Defs/ThingDefs_Buildings/Buildings_Security_Turrets.xml
+Turret_Mortar,0,,Artillery_Mortar,,,,,,CompProperties_Refuelable,BuildingBase > BaseArtilleryBuilding,Core/Defs/ThingDefs_Buildings/Buildings_Security_Turrets.xml
+Turret_RocketswarmLauncher,0,,Gun_RocketswarmLauncher,,,,,,CompProperties_Refuelable,BuildingBase,Core/Defs/ThingDefs_Buildings/Buildings_Security_Turrets.xml
+Turret_Sniper,0,,Gun_TurretSniper,,,,,,CompProperties_Refuelable,BuildingBase > AutocannonTurret,Core/Defs/ThingDefs_Buildings/Buildings_Security_Turrets.xml
+Turret_TacticalTurret,0,,Gun_TacticalTurret,,,,,,,BuildingBase,Anomaly/Defs/ThingDefs_Buildings/Buildings_Misc.xml
+Weapon_GrenadeEMP,1,Primary,,Verb_LaunchProjectile,Proj_GrenadeEMP,12.9,,,,BaseWeapon > BaseMakeableGrenade,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrialGrenades.xml
+Weapon_GrenadeFrag,1,Primary,,Verb_LaunchProjectile,Proj_GrenadeFrag,12.9,,,,BaseWeapon > BaseMakeableGrenade,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrialGrenades.xml
+Weapon_GrenadeMolotov,1,Primary,,Verb_LaunchProjectile,Proj_GrenadeMolotov,12.9,,,,BaseWeapon > BaseMakeableGrenade,Core/Defs/ThingDefs_Misc/Weapons/RangedIndustrialGrenades.xml
+Weapon_GrenadeTox,1,Primary,,Verb_LaunchProjectile,Proj_GrenadeTox,12.9,,,,BaseWeapon > BaseMakeableGrenade,Biotech/Defs/ThingDefs_Misc/Weapons/RangedIndustrial.xml
+WoodFiredGenerator,0,,,,,,,,CompProperties_Refuelable,BuildingBase,Core/Defs/ThingDefs_Buildings/Buildings_Power.xml
+WoodLog,1,Primary,,,,,,,,ResourceBase > ResourceVerbBase,Core/Defs/ThingDefs_Items/Items_Resource_Stuff.xml

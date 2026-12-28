@@ -1,0 +1,26 @@
+{
+  "name": "Market",
+  "items": [
+    {
+      "kind": "table",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "kind": "crate",
+      "x": -1.4,
+      "y": 0,
+      "yaw": 15
+    },
+    {
+      "kind": "Orchard-aef525f",
+      "x": 0.3,
+      "y": 0.94
+    },
+    {
+      "kind": "tree",
+      "x": 2.2,
+      "y": 0.4
+    }
+  ]
+}

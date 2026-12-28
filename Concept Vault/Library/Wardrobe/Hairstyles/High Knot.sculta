@@ -1,0 +1,5 @@
+units("m")
+villager_head_804027_HighKnot0 = box(0.575,0.552,0.197) | bevel(all,0.046,1) | move(0,0.007,1.655) | color(0.50196,0.25098,0.15294)
+villager_head_623021_HighKnot1 = box(0.559,0.177,0.427) | bevel(all,0.036,1) | move(0,0.189,1.47) | color(0.38431,0.18824,0.12941)
+villager_head_efb955_HighKnot2 = box(0.178,0.156,0.065) | move(0,0.084,1.764) | color(0.93725,0.72549,0.33333)
+villager_head_623021_HighKnot3 = box(0.279,0.25,0.162) | bevel(all,0.05,1) | move(0,0.092,1.863) | color(0.38431,0.18824,0.12941)

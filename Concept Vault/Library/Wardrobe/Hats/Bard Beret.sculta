@@ -1,0 +1,6 @@
+units("m")
+villager_head_542041_BardBeret0 = cyl(0.4,0.085,segs=12,z0=1.617) | move(0,0,0) | color(0.32941,0.12549,0.2549)
+villager_head_ab375f_BardBeret1 = box(0.819,0.67,0.199) | bevel(all,0.074,1) | rot(0,-9,0) | move(-0.06,0,1.766) | color(0.67059,0.21569,0.37255)
+villager_head_efb955_BardBeret2 = box(0.091,0.087,0.047) | bevel(all,0.014,1) | move(-0.08,0,1.89) | color(0.93725,0.72549,0.33333)
+villager_head_efb955_BardBeret3 = box(0.083,0.031,0.083) | bevel(all,0.008,1) | rot(0,45,0) | move(0.213,-0.348,1.735) | color(0.93725,0.72549,0.33333)
+villager_head_2b2736_BardBeret4 = box(0.04,0.017,0.04) | rot(0,45,0) | move(0.213,-0.368,1.735) | color(0.16863,0.15294,0.21176)

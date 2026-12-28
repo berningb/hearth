@@ -1,0 +1,32 @@
+[package]
+name="hearth-trials"
+version="0.1.0"
+edition="2024"
+
+[dependencies]
+hearth-goods = { path = "src/items/goods" }
+hearth-materials = { path = "src/visuals/materials" }
+hearth-fixtures = { path = "src/items/fixtures" }
+hearth-simulation = { path = "src/world/simulation" }
+hearth-rendering = { path = "src/visuals/rendering" }
+hearth-ui = { path = "src/ui" }
+hearth-embedded = { path = "src/content/embedded" }
+blake3="1"
+serde_json="1"
+serde={version="1",features=["derive"]}
+bevy={version="0.16.1",default-features=false,features=["bevy_log","bevy_winit","bevy_pbr","bevy_ui","bevy_gizmos","bevy_text","default_font","png","multi_threaded","tonemapping_luts","zstd","bevy_window"]}
+gltf={version="1.4",default-features=false,features=["utils","names"]}
+
+[profile.dev]
+debug=0
+incremental=true
+
+
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = {version="0.61.2", features=["Win32_Storage_FileSystem","Win32_System_Threading","Win32_System_ProcessStatus"]}
+
+# Cache the frequently edited game without rebuilding dependencies or reducing optimization.
+[profile.release.package.hearth-trials]
+incremental = true
+codegen-units = 256

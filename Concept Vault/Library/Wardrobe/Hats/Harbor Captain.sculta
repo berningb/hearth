@@ -1,0 +1,6 @@
+units("m")
+villager_head_213349_HarborCaptain0 = box(0.647,0.59,0.062) | bevel(all,0.025,1) | move(0,-0.14,1.63) | color(0.12941,0.2,0.28627)
+villager_head_e6d7b5_HarborCaptain1 = box(0.718,0.666,0.201) | bevel(all,0.07,1) | move(0,0,1.748) | color(0.90196,0.84314,0.7098)
+villager_head_24395a_HarborCaptain2 = box(0.69,0.678,0.075) | bevel(all,0.02,1) | move(0,0,1.674) | color(0.14118,0.22353,0.35294)
+villager_head_efb955_HarborCaptain3 = box(0.083,0.031,0.083) | bevel(all,0.008,1) | rot(0,45,0) | move(0,-0.35,1.7) | color(0.93725,0.72549,0.33333)
+villager_head_2b2736_HarborCaptain4 = box(0.04,0.017,0.04) | rot(0,45,0) | move(0,-0.37,1.7) | color(0.16863,0.15294,0.21176)

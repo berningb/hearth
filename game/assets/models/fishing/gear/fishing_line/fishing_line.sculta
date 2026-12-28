@@ -1,0 +1,4 @@
+cord_fff1be = box(.012,.012,1) | color(1,.95,.75)
+float_d93e25 = cyl(.065,.093,segs=8) | move(0,0,.046) | color(.85,.24,.15)
+base_ffefca = cyl(.063,.085,segs=8) | move(0,0,-.042) | color(1,.94,.79)
+stem_ffcc55 = cyl(.018,.105,segs=6) | move(0,0,.14) | color(1,.8,.33)

@@ -1,0 +1,49 @@
+35 1149 195 284 fists sword dagger spear mace battleaxe warhammer staff wooden-club quarterstaff
+35 1149 344 431 bow shortbow longbow crossbow sling arrows crossbow-bolts throwing-knives stone-ammunition quiver
+35 1149 487 570 helmet chestplate leg-armor armored-boots armored-gloves leather-vest leather-hood chainmail wooden-shield iron-shield
+35 1151 624 699 linen-shirt linen-trousers wool-tunic cloak straw-hat work-apron sandals leather-boots wool-scarf sleeveless-shirt linen-dress leather-gloves
+35 1151 757 833 amber-ring copper-ring silver-ring gold-ring jade-pendant amber-necklace pearl-earrings bone-necklace leather-bracelet bronze-brooch silver-locket decorative-hairpin
+1367 2337 170 254 hoe shovel sickle watering-can pitchfork rake scythe pruning-shears grain-flail hand-cultivator
+1367 2337 293 374 pickaxe mining-hammer chisel sledgehammer crowbar mining-lantern prospecting-pan ore-basket
+1367 2337 412 486 axe hand-saw hatchet carpenters-hammer mallet wood-chisel hand-drill wood-plane drawknife splitting-wedge
+1367 2337 524 599 sewing-needle scissors shears spindle weaving-shuttle measuring-tape knitting-needles embroidery-hoop needle-case thimble
+1367 2337 634 712 smithing-hammer tongs anvil bellows metal-file crucible casting-mold wire-brush punch grinding-stone
+1367 2337 751 832 fishing-rod fishing-bait fishing-net fish-trap animal-snare hunting-knife fishing-hook fishing-line hunting-horn wooden-animal-call
+2540 3452 173 243 log stick branch bark plank wooden-beam wooden-dowel wood-chips sawdust charcoal
+2540 3454 280 350 rock flint limestone granite sandstone slate marble clay sand salt-crystal
+2541 3525 386 450 iron-ore copper-ore tin-ore silver-ore gold-ore coal iron-ingot copper-ingot tin-ingot bronze-ingot silver-ingot gold-ingot
+2542 3525 485 546 bone hide animal-fat feathers turtle-shell antlers horn fur wool sinew teeth fish-scales
+2542 3526 579 639 cotton flax reed hemp string thread yarn rope cloth linen felt leather
+2543 3526 673 732 nails screws wooden-pegs metal-hinges buckles buttons metal-wire metal-chain leather-straps wooden-handle beeswax tree-resin paper glue
+2543 3526 769 836 brick stone-block building-beam roof-tile thatch-bundle mortar glass-pane wooden-lattice floorboard cobblestone ceramic-tile fence-post
+184 1104 982 1062 carrot potato onion cabbage turnip radish pumpkin beetroot garlic
+175 1107 1096 1175 apple pear plum peach grapes strawberries berries blueberries blackberries
+173 1137 1213 1289 wheat barley oats rye corn rice millet hops sugar-beet sunflower
+157 1156 1326 1390 wheat-seeds carrot-seeds cabbage-seeds pumpkin-seeds onion-seeds cotton-seeds flax-seeds sunflower-seeds apple-sapling pear-sapling oak-sapling pine-sapling
+161 1159 1440 1510 chamomile lavender rosemary thyme mint sage marigold dandelion poppy yarrow daisy wildflower-bouquet
+159 1151 1556 1630 fertilizer compost manure hay-bundle straw-bundle animal-feed birdseed planting-pot seed-pouch plant-support-stake
+1354 2344 985 1067 meat egg milk honey mushroom fresh-fish-fillet poultry-meat butter cream cooking-oil salt flour
+1353 2344 1125 1209 bread vegetable-stew meat-stew porridge grilled-fish roasted-chicken mushroom-soup meat-pie baked-potato scrambled-eggs fruit-tart honey-cake
+1354 2344 1269 1344 ration dried-meat smoked-fish salted-meat pickled-vegetables dried-fruit cheese jam trail-mix crackers
+1354 2344 1405 1482 water-cup herbal-tea fresh-milk apple-juice berry-juice cider ale mead wine vegetable-broth
+1355 2344 1542 1618 ground-pepper sea-salt dried-rosemary dried-thyme cinnamon cloves dried-basil mustard-seeds juniper-berries seasoning-blend
+2421 3506 996 1076 deer-carcass horse-carcass boar-carcass wolf-carcass bear-carcass cow-carcass sheep-carcass goat-carcass pig-carcass elk-carcass
+2422 3497 1128 1198 hare-carcass fox-carcass squirrel-carcass raccoon-carcass badger-carcass frog turtle rabbit-carcass
+2422 3500 1249 1318 chicken-carcass turkey-carcass duck-carcass goose-carcass pheasant-carcass quail-carcass pigeon-carcass grouse-carcass
+2421 3510 1368 1431 whole-fish perch koi trout salmon pike catfish carp eel bass
+2422 3506 1479 1541 crab crayfish shrimp clam mussel oyster lobster sea-snail
+2422 3510 1592 1665 horse-saddle bridle horseshoe animal-brush lead-rope feed-trough milk-pail animal-collar egg-basket grooming-comb
+29 1156 1856 1997 bandages herbal-poultice healing-salve medicinal-herbs tonic medicine-bottle medical-cloth wooden-splint medical-pouch mortar-and-pestle
+29 1158 2154 2298 soap-bar comb hand-mirror washcloth towels tooth-powder perfume-bottle bath-sponge hair-ribbon grooming-kit
+1216 2339 1811 1896 backpack waist-pack scout-pack trail-pack ranger-pack porter-pack satchel coin-purse herbalist-bag hunters-pouch messenger-bag merchants-pack
+1216 2340 1956 2036 pockets utility-belt tool-belt belt-pouch fishing-creel burlap-sack woven-basket shoulder-strap equipment-harness pack-alt belt-alt
+1216 2340 2096 2174 crate wooden-chest barrel jewelry-box lockbox ceramic-pot glass-jar wooden-bucket wicker-hamper clay-amphora wooden-box storage-sack case-alt
+1216 2340 2235 2314 handcart wheelbarrow wooden-wagon covered-wagon cartwheel wooden-sled pack-saddle cargo-net harness raft
+1216 2337 2376 2454 bedroll canvas-tent wool-blanket sleeping-mat canteen waterskin torch lantern tinderbox flint-and-steel compass traveling-map
+2548 3531 1795 1871 cooking-pot frying-pan kettle wooden-bowl ceramic-plate wooden-spoon fork kitchen-knife cutting-board rolling-pin ladle pitcher
+2548 3531 1915 1996 wooden-chair wooden-stool wooden-table bench bed bookshelf wardrobe cabinet writing-desk side-table
+2549 3532 2039 2114 candle candlestick oil-lamp broom rug pillow curtains vase wall-clock linen-sheet decorative-basket ceramic-figurine
+2549 3532 2158 2228 blank-paper parchment ink-bottle quill notebook ledger sealed-letter scroll book wax-seal journal recipe-book
+2549 3532 2271 2342 playing-cards wooden-dice chess-pieces board-game flute lute drum wooden-toy stuffed-doll painting knucklebones fishing-float
+2549 3533 2386 2457 copper-coin silver-coin gold-coin coin-stack gemstone ruby emerald sapphire pearl amber silver-bar gold-bar
+31 1852 2572 2741 cooked-meat cooked-poultry cooked-fish cooked-venison cooked-pork cooked-beef cooked-mutton cooked-rabbit cooked-crab cooked-lobster grilled-sausage meat-skewer

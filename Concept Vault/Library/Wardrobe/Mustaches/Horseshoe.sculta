@@ -1,0 +1,5 @@
+units("m")
+villager_head_693625_Horseshoe0 = box(0.13,0.053,0.055) | bevel(all,0.006,1) | rot(0,-12,0) | move(-0.062,-0.287,1.324) | color(0.41176,0.21176,0.1451)
+villager_head_693625_Horseshoe1 = box(0.044,0.055,0.121) | bevel(all,0.007,1) | move(-0.104,-0.289,1.269) | color(0.41176,0.21176,0.1451)
+villager_head_693625_Horseshoe2 = box(0.13,0.053,0.055) | bevel(all,0.006,1) | rot(0,12,0) | move(0.062,-0.287,1.324) | color(0.41176,0.21176,0.1451)
+villager_head_693625_Horseshoe3 = box(0.044,0.055,0.121) | bevel(all,0.007,1) | move(0.104,-0.289,1.269) | color(0.41176,0.21176,0.1451)

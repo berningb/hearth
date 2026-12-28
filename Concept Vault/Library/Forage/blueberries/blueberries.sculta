@@ -1,0 +1,7 @@
+units("m")
+blueberries_3753b6_1 = box(.079,.079,.077) | bevel(all,.018,1) | move(-.027,-.002,.04) | color(.22,.33,.71)
+blueberries_619bff_2 = box(.084,.084,.083) | bevel(all,.019,1) | move(.036,-.009,.092) | color(.38,.61,1)
+blueberries_5477dc_3 = box(.069,.069,.069) | bevel(all,.016,1) | move(-.04,.01,.107) | color(.33,.47,.86)
+blueberries_233259_4 = box(.026,.013,.019) | move(.035,-.051,.095) | color(.14,.2,.35)
+blueberries_233259_5 = box(.019,.012,.021) | move(-.027,-.04,.043) | color(.14,.2,.35)
+blueberries_79a954_6 = box(.086,.042,.016) | rot(0,-18,25) | move(.003,.022,.138) | color(.47,.66,.33)

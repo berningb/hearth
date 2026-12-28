@@ -1,0 +1,17 @@
+{
+  "name": "Town villager",
+  "coat": "#31796d",
+  "hair": "#7c452d",
+  "skin": "#efae79",
+  "legs": "#543d36",
+  "hat": "None",
+  "count": "1",
+  "seed": "1",
+  "beard": false,
+  "wearhelmet": false,
+  "wearchest": false,
+  "weargloves": false,
+  "wearlegs": false,
+  "wearboots": false,
+  "gear": []
+}

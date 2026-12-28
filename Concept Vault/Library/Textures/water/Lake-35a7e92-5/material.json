@@ -1,0 +1,16 @@
+{
+  "category": "water",
+  "box": [
+    0.15937,
+    0.53333,
+    0.3625,
+    0.86667
+  ],
+  "reference": "library/Studies/Lake-35a7e92/Reference.png",
+  "suggestions": [
+    "water",
+    "wood planks",
+    "brick"
+  ],
+  "file": "library/Textures/water/Lake-35a7e92-5/Albedo.png"
+}

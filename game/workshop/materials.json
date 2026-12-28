@@ -1,0 +1,42 @@
+{
+  "Oak": {
+    "color": "#a26738",
+    "note": "Coppice oak trees in woodland. Season the logs and split them into staves."
+  },
+  "Flint": {
+    "color": "#565c66",
+    "note": "Search chalk banks for nodules. Chip into sharp flakes and bind them to a haft."
+  },
+  "Basalt": {
+    "color": "#383b47",
+    "note": "Collect dark boulders on ridges. Grind and peck into heavy heads."
+  },
+  "Obsidian": {
+    "color": "#35264a",
+    "note": "Find volcanic glass near lava beds. Flake into blades or set shards into oak."
+  },
+  "Copper": {
+    "color": "#ba623d",
+    "note": "Mine green copper ore. Smelt the ore and hammer the copper into plates."
+  },
+  "Bronze": {
+    "color": "#b58739",
+    "note": "Alloy copper with tin from stream gravels. Cast fittings, blades and shield bosses."
+  },
+  "Iron": {
+    "color": "#697580",
+    "note": "Gather bog iron in marshes. Smelt with charcoal and forge the bloom."
+  },
+  "Steel": {
+    "color": "#96bbcc",
+    "note": "Refine iron with carbon at a forge. Harden and temper the finished edge."
+  },
+  "Cotton": {
+    "color": "#e6cfab",
+    "note": "Grow cotton in sunny fields. Spin the fiber and quilt woven layers for armor."
+  },
+  "Leather": {
+    "color": "#904626",
+    "note": "Tan hides with oak bark. Cut into straps or harden into protective panels."
+  }
+}

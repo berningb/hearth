@@ -1,0 +1,4283 @@
+{
+ "aliases": {
+  "Workshop/Game/assets/amber": "Pickup Amber ring",
+  "Workshop/Game/assets/apple": "Pickup Apple",
+  "Workshop/Game/assets/axe": "Pickup Axe",
+  "Workshop/Game/assets/backpack": "Pickup Backpack",
+  "Workshop/Game/assets/bait": "Pickup Fishing bait",
+  "Workshop/Game/assets/bandage_roll": "Pickup Cloth",
+  "Workshop/Game/assets/bedroll": "Pickup Bedroll",
+  "Workshop/Game/assets/beltbag": "Pickup Waist pack",
+  "Workshop/Game/assets/berries": "Pickup Berries",
+  "Workshop/Game/assets/blackberries": "Pickup Blackberries",
+  "Workshop/Game/assets/blueberries": "Pickup Blueberries",
+  "Workshop/Game/assets/bread": "Pickup Bread",
+  "Workshop/Game/assets/cabinet": "Cabinet",
+  "Workshop/Game/assets/canteen": "Pickup Canteen",
+  "Workshop/Game/assets/closet": "Closet",
+  "Workshop/Game/assets/cooked_meat": "Pickup Cooked Meat",
+  "Workshop/Game/assets/firepit": "Firepit",
+  "Workshop/Game/assets/fireplace": "Fireplace",
+  "Workshop/Game/assets/fishing_line": "Pickup Fishing rod",
+  "Workshop/Game/assets/fishing_rod": "Pickup Fishing rod",
+  "Workshop/Game/assets/fishing_rod_flex": "Pickup Fishing rod",
+  "Workshop/Game/assets/flour": "Pickup Flour",
+  "Workshop/Game/assets/grain_grinder": "Grain Grinder",
+  "Workshop/Game/assets/jewelcase": "Chest",
+  "Workshop/Game/assets/meadow/flowers0": "Workshop/Meadow/flowers/flowers0",
+  "Workshop/Game/assets/meadow/flowers1": "Workshop/Meadow/flowers/flowers1",
+  "Workshop/Game/assets/meadow/flowers2": "Workshop/Meadow/flowers/flowers2",
+  "Workshop/Game/assets/meadow/flowers3": "Workshop/Meadow/flowers/flowers3",
+  "Workshop/Game/assets/meadow/flowers4": "Workshop/Meadow/flowers/flowers4",
+  "Workshop/Game/assets/meadow/flowers5": "Workshop/Meadow/flowers/flowers5",
+  "Workshop/Game/assets/meadow/flowers6": "Workshop/Meadow/flowers/flowers6",
+  "Workshop/Game/assets/meadow/flowers7": "Workshop/Meadow/flowers/flowers7",
+  "Workshop/Game/assets/meadow/flowers8": "Workshop/Meadow/flowers/flowers8",
+  "Workshop/Game/assets/meadow/flowers9": "Workshop/Meadow/flowers/flowers9",
+  "Workshop/Game/assets/meadow/rock0": "Workshop/Meadow/rock/rock0",
+  "Workshop/Game/assets/meadow/rock1": "Workshop/Meadow/rock/rock1",
+  "Workshop/Game/assets/meadow/rock2": "Workshop/Meadow/rock/rock2",
+  "Workshop/Game/assets/meadow/rock3": "Workshop/Meadow/rock/rock3",
+  "Workshop/Game/assets/meadow/rock4": "Workshop/Meadow/rock/rock4",
+  "Workshop/Game/assets/meadow/rock5": "Workshop/Meadow/rock/rock5",
+  "Workshop/Game/assets/meadow/rock6": "Workshop/Meadow/rock/rock6",
+  "Workshop/Game/assets/meadow/rock7": "Workshop/Meadow/rock/rock7",
+  "Workshop/Game/assets/meadow/rock8": "Workshop/Meadow/rock/rock8",
+  "Workshop/Game/assets/meadow/rock9": "Workshop/Meadow/rock/rock9",
+  "Workshop/Game/assets/meadow/sedge0": "Workshop/Meadow/Grass - Sedge/sedge0",
+  "Workshop/Game/assets/meadow/sedge1": "Workshop/Meadow/Grass - Sedge/sedge1",
+  "Workshop/Game/assets/meadow/sedge2": "Workshop/Meadow/Grass - Sedge/sedge2",
+  "Workshop/Game/assets/meadow/sedge3": "Workshop/Meadow/Grass - Sedge/sedge3",
+  "Workshop/Game/assets/meadow/sedge4": "Workshop/Meadow/Grass - Sedge/sedge4",
+  "Workshop/Game/assets/meadow/sedge5": "Workshop/Meadow/Grass - Sedge/sedge5",
+  "Workshop/Game/assets/meadow/sedge6": "Workshop/Meadow/Grass - Sedge/sedge6",
+  "Workshop/Game/assets/meadow/sedge7": "Workshop/Meadow/Grass - Sedge/sedge7",
+  "Workshop/Game/assets/meadow/sedge8": "Workshop/Meadow/Grass - Sedge/sedge8",
+  "Workshop/Game/assets/meadow/sedge9": "Workshop/Meadow/Grass - Sedge/sedge9",
+  "Workshop/Game/assets/outhouse": "Outhouse",
+  "Workshop/Game/assets/palisade": "Palisade",
+  "Workshop/Game/assets/pixchest": "Chest",
+  "Workshop/Game/assets/pixlantern": "Lantern",
+  "Workshop/Game/assets/porterbag": "Pickup Porter pack",
+  "Workshop/Game/assets/rangerbag": "Pickup Ranger pack",
+  "Workshop/Game/assets/rocks": "Pickup Rock",
+  "Workshop/Game/assets/scoutbag": "Pickup Scout pack",
+  "Workshop/Game/assets/sedge": "Sedge",
+  "Workshop/Game/assets/sword": "Pickup Sword",
+  "Workshop/Game/assets/torch": "Pickup Torch",
+  "Workshop/Game/assets/trailbag": "Pickup Trail pack",
+  "Workshop/Game/assets/villager": "Villager",
+  "Workshop/Game/assets/watercup": "Pickup Water cup",
+  "Workshop/Imports/burgh-9c42af7/burgh": "Workshop/Game/assets/burgh",
+  "Workshop/Imports/cabinet-137471e/cabinet": "Cabinet",
+  "Workshop/Imports/closet-5f4f880/closet": "Closet",
+  "Workshop/Imports/courser-f0c8215/courser": "Workshop/Game/assets/courser",
+  "Workshop/Imports/coveredwagon-6b178ce/coveredwagon": "Workshop/Game/assets/coveredwagon",
+  "Workshop/Imports/croft-1df713d/croft": "Workshop/Game/assets/croft",
+  "Workshop/Imports/dray-b2b6620/dray": "Workshop/Game/assets/dray",
+  "Workshop/Imports/gobbler-d03d62a/gobbler": "Workshop/Game/assets/gobbler",
+  "Workshop/Imports/hen-ce90115/hen": "Workshop/Game/assets/hen",
+  "Workshop/Imports/ironwheel-caa1412/ironwheel": "Workshop/Game/assets/ironwheel",
+  "Workshop/Imports/leadline-3895426/leadline": "Workshop/Game/assets/leadline",
+  "Workshop/Imports/manger-7bef4a9/manger": "Workshop/Game/assets/manger",
+  "Workshop/Imports/pond_frog-23301f6/pond_frog": "Workshop/Game/assets/pond_frog",
+  "Workshop/Imports/pond_koi-cf94997/pond_koi": "Workshop/Game/assets/pond_koi",
+  "Workshop/Imports/pond_leaves-814b42f/pond_leaves": "Workshop/Game/assets/pond_leaves",
+  "Workshop/Imports/pond_perch-1c001db/pond_perch": "Workshop/Game/assets/pond_perch",
+  "Workshop/Imports/pond_turtle-71ea510/pond_turtle": "Workshop/Game/assets/pond_turtle",
+  "Workshop/Imports/river_birch-89b8717/river_birch": "Workshop/Game/assets/river_birch",
+  "Workshop/Imports/river_snag-52fa738/river_snag": "Workshop/Game/assets/river_snag",
+  "Workshop/Imports/river_twig-b5b8a00/river_twig": "Workshop/Game/assets/river_twig",
+  "Workshop/Imports/stag-5382cc6/stag": "Workshop/Game/assets/stag",
+  "Workshop/Imports/torch-2d2da7f/torch": "Pickup Torch",
+  "Workshop/Imports/yoke-ab4b903/yoke": "Workshop/Game/assets/yoke",
+  "Workshop/Parts/apple/apple": "Pickup Apple",
+  "Workshop/Parts/axe/axe": "Pickup Axe",
+  "Workshop/Parts/bench/bench": "Bench",
+  "Workshop/Parts/bow/bow": "Pickup Bow",
+  "Workshop/Parts/bridge/bridge": "Bridge",
+  "Workshop/Parts/casement/casement": "Casement",
+  "Workshop/Parts/chair/chair": "Chair",
+  "Workshop/Parts/chest/chest": "Chest",
+  "Workshop/Parts/crate/crate": "Crate",
+  "Workshop/Parts/curtains/curtains": "Curtains",
+  "Workshop/Parts/fence/fence": "Fence",
+  "Workshop/Parts/fir/fir": "Fir",
+  "Workshop/Parts/forttower/forttower": "Workshop/Parts/tower/tower",
+  "Workshop/Parts/grain/grain": "Grain",
+  "Workshop/Parts/hare/hare": "Hare",
+  "Workshop/Parts/lantern/lantern": "Lantern",
+  "Workshop/Parts/maple/maple": "Maple",
+  "Workshop/Parts/meat/meat": "Pickup Meat",
+  "Workshop/Parts/mug/mug": "Pickup Water cup",
+  "Workshop/Parts/pine/pine": "Fir",
+  "Workshop/Parts/rabbit/rabbit": "Hare",
+  "Workshop/Parts/rock/rock": "Pickup Rock",
+  "Workshop/Parts/stakes/stakes": "Stakes",
+  "Workshop/Parts/stove/stove": "Stove",
+  "Workshop/Parts/sword/sword": "Pickup Sword",
+  "Workshop/Parts/table/table": "Table",
+  "Workshop/Parts/tree/tree": "Maple",
+  "Workshop/Parts/vase/vase": "Vase",
+  "Workshop/Parts/villager/villager": "Villager",
+  "Workshop/Parts/wall/wall": "Wall",
+  "Workshop/Parts/water/water": "Water",
+  "Workshop/Parts/wood/wood": "Wood",
+  "Workshop/Wardrobe/Equipment/Herbalist Satchel": "Pickup Backpack",
+  "Workshop/Wardrobe/Equipment/Trail Pack": "Pickup Trail pack",
+  "Workshop/Wardrobe/Rings/Amber Band": "Pickup Amber ring"
+ },
+ "assets": {
+  "Altar": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Decor"
+  },
+  "Animal bed": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Animal care"
+  },
+  "Anvil": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Work surfaces"
+  },
+  "Apple tree": {
+   "grants": {
+    "fell": "Timber tree",
+    "pick_apple": "Orchard",
+    "produce_timber": "Timber tree"
+   },
+   "path": "Environment/Vegetation/Trees",
+   "variant": "Tree"
+  },
+  "Armor stand": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Storage"
+  },
+  "Artwork": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Decor"
+  },
+  "Bakery": {
+   "grants": {
+    "enter": "Building",
+    "fit_stove": "Local",
+    "furnish": "Furnished prefab"
+   },
+   "path": "Prefabs/Buildings"
+  },
+  "Balcony": {
+   "grants": {
+    "guard_edges": "Local",
+    "lay_floor": "Local"
+   },
+   "path": "Construction/Floors"
+  },
+  "Banner": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Decor"
+  },
+  "Bar counter": {
+   "capacity": 16,
+   "grants": {
+    "craft_and_place": "Local",
+    "store": "Local",
+    "support_items": "Local"
+   },
+   "path": "Furniture & fixtures/Work surfaces"
+  },
+  "Bathtub": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Utilities"
+  },
+  "Bear": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Entities/Animals"
+  },
+  "Bed": {
+   "grants": {
+    "sleep": "Bed",
+    "speed_up_time": "Bed"
+   },
+   "path": "Furniture & fixtures/Sleeping"
+  },
+  "Bedroom": {
+   "grants": {
+    "enter": "Building",
+    "furnish": "Furnished prefab"
+   },
+   "path": "Prefabs/Rooms"
+  },
+  "Bench": {
+   "capacity": 8,
+   "grants": {
+    "sit": "Seat",
+    "store": "Storage"
+   },
+   "path": "Furniture & fixtures/Seating"
+  },
+  "Bird feeder": {
+   "capacity": 5,
+   "grants": {
+    "block_path": "Local",
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Utilities"
+  },
+  "Blackberry bush": {
+   "grants": {
+    "clear_bush": "Local",
+    "grow_berries": "Local",
+    "pick_berries": "Local",
+    "search_bush": "Local"
+   },
+   "path": "Environment/Vegetation/Bushes",
+   "variant": "Bush"
+  },
+  "Blueberry bush": {
+   "grants": {
+    "clear_bush": "Local",
+    "grow_berries": "Local",
+    "pick_berries": "Local",
+    "search_bush": "Local"
+   },
+   "path": "Environment/Vegetation/Bushes",
+   "variant": "Bush"
+  },
+  "Bowl": {
+   "grants": {
+    "set_on_surface": "Small prop"
+   },
+   "path": "Furniture & fixtures/Cooking"
+  },
+  "Bridge": {
+   "grants": {
+    "cross_water": "Local"
+   },
+   "path": "Construction/Bridges"
+  },
+  "Bush": {
+   "grants": {
+    "clear_bush": "Local",
+    "grow_berries": "Local",
+    "pick_berries": "Local",
+    "search_bush": "Local"
+   },
+   "path": "Environment/Vegetation/Bushes"
+  },
+  "Butcher Table": {
+   "grants": {
+    "block_path": "Local",
+    "butcher_carcass": "Local",
+    "butcher_catch": "Local",
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Cooking"
+  },
+  "Cabinet": {
+   "capacity": 32,
+   "grants": {
+    "store": "Storage"
+   },
+   "path": "Furniture & fixtures/Storage"
+  },
+  "Casement": {
+   "grants": {
+    "break_pane": "Paned opening",
+    "close": "Paned opening",
+    "open": "Paned opening",
+    "vault": "Paned opening"
+   },
+   "path": "Construction/Openings/Windows"
+  },
+  "Chair": {
+   "grants": {
+    "sit": "Seat"
+   },
+   "path": "Furniture & fixtures/Seating"
+  },
+  "Chest": {
+   "capacity": 48,
+   "grants": {
+    "craft_and_place": "Local",
+    "store": "Storage"
+   },
+   "path": "Furniture & fixtures/Storage"
+  },
+  "Closet": {
+   "capacity": 48,
+   "grants": {
+    "store": "Storage"
+   },
+   "path": "Furniture & fixtures/Storage"
+  },
+  "Cottage": {
+   "grants": {
+    "enter": "Building",
+    "fit_stove": "Local",
+    "furnish": "Furnished prefab"
+   },
+   "path": "Prefabs/Buildings"
+  },
+  "Cotton": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Agriculture/Feeding stations"
+  },
+  "Counter": {
+   "capacity": 16,
+   "grants": {
+    "store": "Storage",
+    "support_items": "Surface"
+   },
+   "path": "Furniture & fixtures/Work surfaces"
+  },
+  "Crafting Bench": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Furniture & fixtures/Furniture"
+  },
+  "Crate": {
+   "capacity": 20,
+   "grants": {
+    "craft_and_place": "Local",
+    "store": "Storage",
+    "support_items": "Surface"
+   },
+   "path": "Furniture & fixtures/Storage"
+  },
+  "Crib": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Sleeping"
+  },
+  "Curtains": {
+   "grants": {
+    "break_pane": "Paned opening",
+    "close": "Paned opening",
+    "open": "Paned opening",
+    "vault": "Paned opening"
+   },
+   "path": "Construction/Openings/Windows"
+  },
+  "Desk": {
+   "capacity": 8,
+   "grants": {
+    "store": "Storage",
+    "support_items": "Surface"
+   },
+   "path": "Furniture & fixtures/Work surfaces"
+  },
+  "Dig": {
+   "grants": {
+    "lower_ground": "Local"
+   },
+   "path": "Development/Editor tools"
+  },
+  "Door": {
+   "grants": {
+    "close": "Local",
+    "open": "Local"
+   },
+   "path": "Construction/Openings/Doors"
+  },
+  "Door bar": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Security"
+  },
+  "Feeding trough": {
+   "capacity": 12,
+   "grants": {
+    "craft_and_place": "Local",
+    "store": "Local"
+   },
+   "path": "Furniture & fixtures/Animal care"
+  },
+  "Fence": {
+   "grants": {
+    "block_path": "Barrier"
+   },
+   "path": "Construction/Railings and fences"
+  },
+  "Fence Gate": {
+   "grants": {
+    "pass_between_posts": "Local"
+   },
+   "path": "Construction/Railings and fences"
+  },
+  "Fermentation barrel": {
+   "capacity": 8,
+   "grants": {
+    "craft_and_place": "Local",
+    "store": "Local"
+   },
+   "path": "Furniture & fixtures/Storage"
+  },
+  "Fine workbench": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Work surfaces"
+  },
+  "Fir": {
+   "grants": {
+    "fell": "Timber tree",
+    "produce_timber": "Timber tree"
+   },
+   "path": "Environment/Vegetation/Trees"
+  },
+  "Firepit": {
+   "grants": {
+    "bake_bread": "Local",
+    "block_path": "Local",
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Cooking"
+  },
+  "Fireplace": {
+   "grants": {
+    "bake_bread": "Local",
+    "block_path": "Local",
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Cooking"
+  },
+  "Flatten": {
+   "grants": {
+    "level_ground": "Local"
+   },
+   "path": "Development/Editor tools"
+  },
+  "Floor": {
+   "grants": {
+    "guard_edges": "Local",
+    "lay_floor": "Local"
+   },
+   "path": "Construction/Floors"
+  },
+  "Flowers": {
+   "grants": {
+    "walk_through": "Ground cover"
+   },
+   "path": "Environment/Vegetation/Flowers"
+  },
+  "Forge": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Work surfaces"
+  },
+  "Games table": {
+   "capacity": 4,
+   "grants": {
+    "craft_and_place": "Local",
+    "store": "Local",
+    "support_items": "Local"
+   },
+   "path": "Furniture & fixtures/Work surfaces"
+  },
+  "Gate": {
+   "grants": {
+    "pass_between_posts": "Local"
+   },
+   "path": "Construction/Fortifications"
+  },
+  "Grain": {
+   "grants": {
+    "grow": "Local",
+    "harvest": "Local",
+    "sow": "Local",
+    "tend": "Local"
+   },
+   "path": "Agriculture/Crops"
+  },
+  "Grain Grinder": {
+   "grants": {
+    "block_path": "Local",
+    "craft_and_place": "Local",
+    "mill_grain": "Local"
+   },
+   "path": "Furniture & fixtures/Cooking"
+  },
+  "Grass": {
+   "grants": {
+    "paint_ground": "Local"
+   },
+   "path": "Environment/Terrain"
+  },
+  "Hare": {
+   "grants": {
+    "roam": "Local",
+    "swim": "Local",
+    "yield_carcass": "Game animal"
+   },
+   "path": "Entities/Animals/Mammals"
+  },
+  "Healwort": {
+   "grants": {
+    "grow": "Local",
+    "harvest": "Local",
+    "sow": "Local",
+    "tend": "Local"
+   },
+   "path": "Agriculture/Crops"
+  },
+  "Herbalist table": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Work surfaces"
+  },
+  "Hospital bed": {
+   "grants": {
+    "sleep": "Bed",
+    "speed_up_time": "Bed",
+    "treat_patient": "Medical bed"
+   },
+   "path": "Furniture & fixtures/Sleeping"
+  },
+  "Inn": {
+   "grants": {
+    "connect_floors": "Multi-storey building",
+    "enter": "Building",
+    "fit_stove": "Local",
+    "furnish": "Furnished prefab"
+   },
+   "path": "Prefabs/Buildings"
+  },
+  "Instrument": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Decor"
+  },
+  "Keep": {
+   "grants": {
+    "connect_floors": "Multi-storey building",
+    "enter": "Building",
+    "furnish": "Furnished prefab"
+   },
+   "path": "Prefabs/Buildings"
+  },
+  "Kitchen": {
+   "grants": {
+    "enter": "Building",
+    "fit_stove": "Local",
+    "furnish": "Furnished prefab"
+   },
+   "path": "Prefabs/Rooms"
+  },
+  "Ladder": {
+   "grants": {
+    "climb": "Local"
+   },
+   "path": "Construction/Vertical access"
+  },
+  "Lamp": {
+   "grants": {
+    "emit_light": "Light"
+   },
+   "path": "Furniture & fixtures/Lighting"
+  },
+  "Lantern": {
+   "grants": {
+    "emit_light": "Light",
+    "set_on_surface": "Small prop"
+   },
+   "path": "Furniture & fixtures/Lighting"
+  },
+  "Large table": {
+   "capacity": 24,
+   "grants": {
+    "craft_and_place": "Local",
+    "store": "Local",
+    "support_items": "Local"
+   },
+   "path": "Furniture & fixtures/Work surfaces"
+  },
+  "Library": {
+   "grants": {
+    "enter": "Building",
+    "furnish": "Furnished prefab"
+   },
+   "path": "Prefabs/Rooms"
+  },
+  "Lily": {
+   "grants": {
+    "walk_through": "Ground cover"
+   },
+   "path": "Environment/Vegetation/Aquatic plants"
+  },
+  "Locked chest": {
+   "capacity": 48,
+   "grants": {
+    "craft_and_place": "Local",
+    "store": "Local"
+   },
+   "path": "Furniture & fixtures/Storage"
+  },
+  "Lounge": {
+   "grants": {
+    "enter": "Building",
+    "furnish": "Furnished prefab"
+   },
+   "path": "Prefabs/Rooms"
+  },
+  "Maple": {
+   "grants": {
+    "fell": "Timber tree",
+    "pick_apple": "Orchard",
+    "produce_timber": "Timber tree"
+   },
+   "path": "Environment/Vegetation/Trees"
+  },
+  "Market": {
+   "grants": {
+    "connect_floors": "Multi-storey building",
+    "enter": "Building",
+    "fit_stove": "Local",
+    "furnish": "Furnished prefab"
+   },
+   "path": "Prefabs/Buildings"
+  },
+  "Medicine cabinet": {
+   "capacity": 16,
+   "grants": {
+    "craft_and_place": "Local",
+    "store": "Local"
+   },
+   "path": "Furniture & fixtures/Storage"
+  },
+  "Mug": {
+   "grants": {
+    "set_on_surface": "Small prop"
+   },
+   "path": "Furniture & fixtures/Cooking"
+  },
+  "Nesting box": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Animal care"
+  },
+  "Open wall": {
+   "grants": {
+    "remove_wall": "Local"
+   },
+   "path": "Construction/Walls"
+  },
+  "Opening": {
+   "grants": {
+    "pass_through": "Local"
+   },
+   "path": "Construction/Openings/Passages"
+  },
+  "Outhouse": {
+   "grants": {
+    "use_privy": "Privy"
+   },
+   "path": "Furniture & fixtures/Sanitation"
+  },
+  "Palisade": {
+   "grants": {
+    "block_path": "Barrier"
+   },
+   "path": "Construction/Fortifications"
+  },
+  "Path": {
+   "grants": {
+    "paint_ground": "Local"
+   },
+   "path": "Environment/Terrain"
+  },
+  "Pickup Acorn": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Metals"
+  },
+  "Pickup Amber ring": {
+   "grants": {
+    "admire": "Local",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Pickup Animal fat": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Animal products"
+  },
+  "Pickup Apple": {
+   "grants": {
+    "attach": "Pack attachment",
+    "drop": "Pickup",
+    "eat": "Food",
+    "feed_horse": "Local",
+    "pack_ration": "Local",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Consumables/Raw food"
+  },
+  "Pickup Apple seeds": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Metals"
+  },
+  "Pickup Arrows": {
+   "grants": {
+    "ammunition": "Local",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Weapons/Ammunition"
+  },
+  "Pickup Axe": {
+   "grants": {
+    "attack": "Melee",
+    "break_window": "Axe",
+    "butcher": "Axe",
+    "chop": "Axe",
+    "drop": "Pickup",
+    "equip": "Melee",
+    "pick_up": "Pickup",
+    "split": "Axe",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Weapons/Melee/Axe"
+  },
+  "Pickup Backpack": {
+   "grants": {
+    "carry_contents": "Pack",
+    "drop": "Pickup",
+    "equip": "Pack",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Carrying equipment/Packs"
+  },
+  "Pickup Bandages": {
+   "grants": {
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup",
+    "treat": "Local"
+   },
+   "path": "Consumables/Medicine"
+  },
+  "Pickup Bear carcass": {
+   "grants": {
+    "butcherable": "Carcass",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Carcasses"
+  },
+  "Pickup Bedroll": {
+   "grants": {
+    "attach": "Pack attachment",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Attachments"
+  },
+  "Pickup Berries": {
+   "grants": {
+    "attach": "Pack attachment",
+    "drop": "Pickup",
+    "eat": "Food",
+    "pack_ration": "Local",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Consumables/Raw food"
+  },
+  "Pickup Berry seeds": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Metals"
+  },
+  "Pickup Bird nest": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Metals"
+  },
+  "Pickup Blackberries": {
+   "grants": {
+    "attach": "Pack attachment",
+    "drop": "Pickup",
+    "eat": "Food",
+    "pack_ration": "Local",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Consumables/Raw food"
+  },
+  "Pickup Blackberry seeds": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Metals"
+  },
+  "Pickup Blueberries": {
+   "grants": {
+    "attach": "Pack attachment",
+    "drop": "Pickup",
+    "eat": "Food",
+    "pack_ration": "Local",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Consumables/Raw food"
+  },
+  "Pickup Blueberry seeds": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Metals"
+  },
+  "Pickup Bone": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Animal products"
+  },
+  "Pickup Bone Dust": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Animal products",
+   "variant": "Pickup Bone"
+  },
+  "Pickup Boots": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Armor",
+    "pick_up": "Pickup",
+    "protect": "Armor",
+    "repair_durability": "Armor",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Pickup Bow": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Local",
+    "pick_up": "Pickup",
+    "shoot": "Local",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Weapons/Ranged"
+  },
+  "Pickup Bread": {
+   "grants": {
+    "attach": "Pack attachment",
+    "drop": "Pickup",
+    "eat": "Food",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Consumables/Prepared food"
+  },
+  "Pickup Canteen": {
+   "grants": {
+    "attach": "Pack attachment",
+    "drink": "Vessel",
+    "drop": "Pickup",
+    "empty": "Vessel",
+    "fill": "Vessel",
+    "pick_up": "Pickup",
+    "pour": "Vessel",
+    "transfer": "Pickup"
+   },
+   "path": "Consumables/Drinks"
+  },
+  "Pickup Carpenter's hammer": {
+   "grants": {
+    "build": "Local",
+    "drop": "Pickup",
+    "equip": "Local",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Tools"
+  },
+  "Pickup Chest": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Armor",
+    "pick_up": "Pickup",
+    "protect": "Armor",
+    "repair_durability": "Armor",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Armor/Torso"
+  },
+  "Pickup Chicken carcass": {
+   "grants": {
+    "butcherable": "Carcass",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Carcasses"
+  },
+  "Pickup Cloth": {
+   "grants": {
+    "attach": "Pack attachment",
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "make_bandages": "Local",
+    "pick_up": "Pickup",
+    "repair": "Local",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Processed materials"
+  },
+  "Pickup Cooked Meat": {
+   "grants": {
+    "attach": "Pack attachment",
+    "drop": "Pickup",
+    "eat": "Food",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Consumables/Prepared food"
+  },
+  "Pickup Cotton": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Wood"
+  },
+  "Pickup Cotton seeds": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Metals"
+  },
+  "Pickup Deer carcass": {
+   "grants": {
+    "butcherable": "Carcass",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Carcasses"
+  },
+  "Pickup Digging stick": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Local",
+    "pick_up": "Pickup",
+    "till": "Local",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Tools"
+  },
+  "Pickup Egg": {
+   "grants": {
+    "attach": "Local",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Consumables/Raw food"
+  },
+  "Pickup Feathers": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Animal products"
+  },
+  "Pickup Fishing bait": {
+   "grants": {
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Consumables/Fishing"
+  },
+  "Pickup Fishing rod": {
+   "grants": {
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Tools/Fishing"
+  },
+  "Pickup Fitted prosthetic": {
+   "grants": {
+    "attach_prosthetic": "Local",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Prosthetics"
+  },
+  "Pickup Flour": {
+   "grants": {
+    "bake_bread": "Local",
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Processed materials"
+  },
+  "Pickup Gloves": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Armor",
+    "pick_up": "Pickup",
+    "protect": "Armor",
+    "repair_durability": "Armor",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Pickup Grain": {
+   "grants": {
+    "drop": "Pickup",
+    "pack_ration": "Local",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Consumables/Raw food"
+  },
+  "Pickup Hand hook": {
+   "grants": {
+    "attach_prosthetic": "Local",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Prosthetics"
+  },
+  "Pickup Hand saw": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Local",
+    "pick_up": "Pickup",
+    "split": "Local",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Tools"
+  },
+  "Pickup Hare carcass": {
+   "grants": {
+    "butcherable": "Carcass",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Carcasses"
+  },
+  "Pickup Healwort leaves": {
+   "grants": {
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup",
+    "treat": "Local"
+   },
+   "path": "Consumables/Medicine"
+  },
+  "Pickup Healwort seeds": {
+   "grants": {
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "plant_seed": "Local",
+    "transfer": "Pickup"
+   },
+   "path": "Agriculture/Crops"
+  },
+  "Pickup Helmet": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Armor",
+    "pick_up": "Pickup",
+    "protect": "Armor",
+    "repair_durability": "Armor",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Armor/Head"
+  },
+  "Pickup Herbal medicine": {
+   "grants": {
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup",
+    "treat": "Local"
+   },
+   "path": "Consumables/Medicine"
+  },
+  "Pickup Hide": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Animal products"
+  },
+  "Pickup Horse carcass": {
+   "grants": {
+    "butcherable": "Carcass",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Carcasses"
+  },
+  "Pickup Horse saddle": {
+   "grants": {
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Riding equipment"
+  },
+  "Pickup Jewelry box": {
+   "grants": {
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "store_rings": "Local",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Carrying equipment/Cases"
+  },
+  "Pickup Knife": {
+   "grants": {
+    "attack": "Melee",
+    "drop": "Pickup",
+    "equip": "Melee",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Weapons/Melee/Knife"
+  },
+  "Pickup Leaf": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Metals"
+  },
+  "Pickup Leather": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Processed materials"
+  },
+  "Pickup Leather vest": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Armor",
+    "pick_up": "Pickup",
+    "protect": "Armor",
+    "repair_durability": "Armor",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Armor/Torso"
+  },
+  "Pickup Legs": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Armor",
+    "pick_up": "Pickup",
+    "protect": "Armor",
+    "repair_durability": "Armor",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Armor/Legs"
+  },
+  "Pickup Linen shirt": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Armor",
+    "pick_up": "Pickup",
+    "protect": "Armor",
+    "repair_durability": "Armor",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Armor/Torso"
+  },
+  "Pickup Log": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "split": "Local",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Wood"
+  },
+  "Pickup Meat": {
+   "grants": {
+    "drop": "Pickup",
+    "pack_ration": "Local",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Consumables/Raw food"
+  },
+  "Pickup Medical supplies": {
+   "grants": {
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup",
+    "treat": "Local"
+   },
+   "path": "Consumables/Medicine"
+  },
+  "Pickup Peg leg": {
+   "grants": {
+    "attach_prosthetic": "Local",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Prosthetics"
+  },
+  "Pickup Pickaxe": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Local",
+    "mine": "Local",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Tools"
+  },
+  "Pickup Pinecone": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Metals"
+  },
+  "Pickup Plank": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Processed materials"
+  },
+  "Pickup Porter pack": {
+   "grants": {
+    "carry_contents": "Pack",
+    "drop": "Pickup",
+    "equip": "Pack",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Carrying equipment/Packs"
+  },
+  "Pickup Ranger pack": {
+   "grants": {
+    "carry_contents": "Pack",
+    "drop": "Pickup",
+    "equip": "Pack",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Carrying equipment/Packs"
+  },
+  "Pickup Ration": {
+   "grants": {
+    "drop": "Pickup",
+    "eat": "Food",
+    "heat_ration": "Local",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Consumables/Prepared food"
+  },
+  "Pickup Rock": {
+   "grants": {
+    "attach": "Pack attachment",
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Stone"
+  },
+  "Pickup Scout pack": {
+   "grants": {
+    "carry_contents": "Pack",
+    "drop": "Pickup",
+    "equip": "Pack",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Carrying equipment/Packs"
+  },
+  "Pickup Sewing needle": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Local",
+    "pick_up": "Pickup",
+    "sew": "Local",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Tools"
+  },
+  "Pickup Shovel": {
+   "grants": {
+    "dig": "Local",
+    "drop": "Pickup",
+    "equip": "Local",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Tools"
+  },
+  "Pickup Sickle": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Local",
+    "harvest": "Local",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Tools"
+  },
+  "Pickup Spear": {
+   "grants": {
+    "attack": "Melee",
+    "drop": "Pickup",
+    "equip": "Melee",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Weapons/Melee/Spear"
+  },
+  "Pickup Staff": {
+   "grants": {
+    "attack": "Melee",
+    "drop": "Pickup",
+    "equip": "Melee",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Weapons/Melee/Staff"
+  },
+  "Pickup Stick": {
+   "grants": {
+    "attack": "Melee",
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "equip": "Melee",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Wood"
+  },
+  "Pickup Stone hoe": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Local",
+    "pick_up": "Pickup",
+    "till": "Local",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Tools"
+  },
+  "Pickup String": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Wood"
+  },
+  "Pickup Sword": {
+   "grants": {
+    "attack": "Melee",
+    "break_window": "Local",
+    "drop": "Pickup",
+    "equip": "Melee",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Weapons/Melee/Sword"
+  },
+  "Pickup Torch": {
+   "grants": {
+    "attach": "Pack attachment",
+    "drop": "Pickup",
+    "emit_light": "Local",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Attachments"
+  },
+  "Pickup Trail pack": {
+   "grants": {
+    "carry_contents": "Pack",
+    "drop": "Pickup",
+    "equip": "Pack",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Carrying equipment/Packs"
+  },
+  "Pickup Turkey carcass": {
+   "grants": {
+    "butcherable": "Carcass",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Carcasses"
+  },
+  "Pickup Turtle shell": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Animal products"
+  },
+  "Pickup Waist pack": {
+   "grants": {
+    "carry_contents": "Pack",
+    "drop": "Pickup",
+    "equip": "Pack",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Carrying equipment/Packs"
+  },
+  "Pickup Water cup": {
+   "grants": {
+    "attach": "Pack attachment",
+    "drink": "Vessel",
+    "drop": "Pickup",
+    "empty": "Vessel",
+    "fill": "Vessel",
+    "pick_up": "Pickup",
+    "pour": "Vessel",
+    "transfer": "Pickup"
+   },
+   "path": "Consumables/Drinks"
+  },
+  "Pickup Wheat seeds": {
+   "grants": {
+    "craft_with": "Craft material",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Raw materials/Metals"
+  },
+  "Pickup Whole fish": {
+   "grants": {
+    "butcherable": "Carcass",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Catches"
+  },
+  "Pickup Whole frog": {
+   "grants": {
+    "butcherable": "Carcass",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Catches"
+  },
+  "Pickup Whole koi": {
+   "grants": {
+    "butcherable": "Carcass",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Catches"
+  },
+  "Pickup Whole perch": {
+   "grants": {
+    "butcherable": "Carcass",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Catches"
+  },
+  "Pickup Whole turtle": {
+   "grants": {
+    "butcherable": "Carcass",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Catches"
+  },
+  "Pickup Wolf carcass": {
+   "grants": {
+    "butcherable": "Carcass",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Resources/Carcasses"
+  },
+  "Pickup Wooden arm": {
+   "grants": {
+    "attach_prosthetic": "Local",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Prosthetics"
+  },
+  "Pickup Wooden leg": {
+   "grants": {
+    "attach_prosthetic": "Local",
+    "drop": "Pickup",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Prosthetics"
+  },
+  "Pickup Woven basket": {
+   "grants": {
+    "drop": "Pickup",
+    "equip": "Local",
+    "gather": "Local",
+    "pick_up": "Pickup",
+    "transfer": "Pickup"
+   },
+   "path": "Equipment/Tools"
+  },
+  "Pine": {
+   "grants": {
+    "fell": "Timber tree",
+    "produce_timber": "Timber tree"
+   },
+   "path": "Environment/Vegetation/Trees"
+  },
+  "Plant": {
+   "grants": {
+    "set_on_surface": "Small prop"
+   },
+   "path": "Furniture & fixtures/Decorations"
+  },
+  "Railing": {
+   "grants": {
+    "guard_edges": "Local"
+   },
+   "path": "Construction/Railings and fences"
+  },
+  "Raise": {
+   "grants": {
+    "raise_ground": "Local"
+   },
+   "path": "Development/Editor tools"
+  },
+  "Red berry bush": {
+   "grants": {
+    "clear_bush": "Local",
+    "grow_berries": "Local",
+    "pick_berries": "Local",
+    "search_bush": "Local"
+   },
+   "path": "Environment/Vegetation/Bushes",
+   "variant": "Bush"
+  },
+  "Rock": {
+   "grants": {
+    "block_path": "Local"
+   },
+   "path": "Environment/Geology/Rock"
+  },
+  "Room": {
+   "grants": {
+    "enter": "Building"
+   },
+   "path": "Prefabs/Rooms"
+  },
+  "Rug": {
+   "grants": {
+    "walk_over": "Local"
+   },
+   "path": "Furniture & fixtures/Decorations"
+  },
+  "Sand": {
+   "grants": {
+    "paint_ground": "Local"
+   },
+   "path": "Environment/Terrain"
+  },
+  "Sawbench": {
+   "grants": {
+    "block_path": "Local",
+    "craft_and_place": "Local",
+    "saw_timber": "Local",
+    "support_items": "Surface"
+   },
+   "path": "Furniture & fixtures/Work surfaces"
+  },
+  "Scarecrow": {
+   "grants": {
+    "block_path": "Local",
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Utilities"
+  },
+  "Sedge": {
+   "grants": {
+    "walk_through": "Ground cover"
+   },
+   "path": "Environment/Vegetation/Grasses"
+  },
+  "Seed basket": {
+   "capacity": 8,
+   "grants": {
+    "block_path": "Local",
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Furniture"
+  },
+  "Shelf": {
+   "capacity": 32,
+   "grants": {
+    "store": "Storage",
+    "support_items": "Surface"
+   },
+   "path": "Furniture & fixtures/Storage"
+  },
+  "Sofa": {
+   "grants": {
+    "sit": "Seat"
+   },
+   "path": "Furniture & fixtures/Seating"
+  },
+  "Spinner": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Furniture & fixtures/Furniture"
+  },
+  "Squirrel": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Entities/Animals"
+  },
+  "Stairs": {
+   "grants": {
+    "climb": "Local"
+   },
+   "path": "Construction/Vertical access"
+  },
+  "Stakes": {
+   "grants": {
+    "block_path": "Barrier"
+   },
+   "path": "Construction/Fortifications"
+  },
+  "Stonecutting bench": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Work surfaces"
+  },
+  "Stool": {
+   "grants": {
+    "craft_and_place": "Local",
+    "sit": "Local"
+   },
+   "path": "Furniture & fixtures/Seating"
+  },
+  "Stove": {
+   "grants": {
+    "emit_light": "Stove",
+    "emit_smoke": "Stove",
+    "heat": "Stove",
+    "support_items": "Surface"
+   },
+   "path": "Furniture & fixtures/Cooking"
+  },
+  "Studio 1": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Test assets"
+  },
+  "Studio 2": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Test assets"
+  },
+  "Studio 3": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Test assets"
+  },
+  "Studio 4": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Test assets"
+  },
+  "Table": {
+   "grants": {
+    "craft_at_table": "Workbench",
+    "support_items": "Surface"
+   },
+   "path": "Furniture & fixtures/Work surfaces"
+  },
+  "Tanning Rack": {
+   "grants": {
+    "block_path": "Local",
+    "craft_and_place": "Local",
+    "tan_hide": "Local"
+   },
+   "path": "Furniture & fixtures/Furniture"
+  },
+  "Throne": {
+   "grants": {
+    "craft_and_place": "Local",
+    "sit": "Local"
+   },
+   "path": "Furniture & fixtures/Seating"
+  },
+  "Tower": {
+   "grants": {
+    "connect_floors": "Multi-storey building",
+    "enter": "Building",
+    "furnish": "Furnished prefab"
+   },
+   "path": "Prefabs/Buildings"
+  },
+  "Training dummy": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Training"
+  },
+  "Tree": {
+   "grants": {
+    "fell": "Timber tree",
+    "pick_apple": "Orchard",
+    "produce_timber": "Timber tree"
+   },
+   "path": "Environment/Vegetation/Trees"
+  },
+  "Vase": {
+   "grants": {
+    "set_on_surface": "Small prop"
+   },
+   "path": "Furniture & fixtures/Decorations"
+  },
+  "Villager": {
+   "display": "Human",
+   "grants": {
+    "direct_control": "Humanoid",
+    "hold_item": "Humanoid",
+    "interact": "Humanoid",
+    "meet_needs": "Humanoid",
+    "ride": "Humanoid",
+    "wear_armor": "Humanoid",
+    "wear_outfit": "Humanoid",
+    "work": "Humanoid"
+   },
+   "path": "Entities/People"
+  },
+  "Wall": {
+   "grants": {
+    "build_wall": "Local"
+   },
+   "path": "Construction/Walls"
+  },
+  "Water": {
+   "grants": {
+    "drink_at": "Water source",
+    "paint_water": "Local",
+    "supply_river_salvage": "Local",
+    "support_aquatic_life": "Local",
+    "wash": "Water source"
+   },
+   "path": "Environment/Water/Water surface"
+  },
+  "Water Bucket": {
+   "grants": {
+    "craft_and_place": "Local"
+   },
+   "path": "Furniture & fixtures/Sanitation"
+  },
+  "Water barrel": {
+   "capacity": 16,
+   "grants": {
+    "craft_and_place": "Local",
+    "store": "Local"
+   },
+   "path": "Furniture & fixtures/Storage"
+  },
+  "Water trough": {
+   "capacity": 12,
+   "grants": {
+    "craft_and_place": "Local",
+    "store": "Local"
+   },
+   "path": "Furniture & fixtures/Animal care"
+  },
+  "Weapon rack": {
+   "capacity": 12,
+   "grants": {
+    "craft_and_place": "Local",
+    "store": "Local"
+   },
+   "path": "Furniture & fixtures/Storage"
+  },
+  "Well": {
+   "grants": {
+    "drink_at": "Water source",
+    "refill": "Well",
+    "wash": "Water source"
+   },
+   "path": "Furniture & fixtures/Water supply"
+  },
+  "Window": {
+   "grants": {
+    "break_pane": "Paned opening",
+    "close": "Paned opening",
+    "open": "Paned opening",
+    "vault": "Paned opening"
+   },
+   "path": "Construction/Openings/Windows"
+  },
+  "Wolf": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Entities/Animals"
+  },
+  "Wood": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Raw materials/Wood"
+  },
+  "Workshop": {
+   "grants": {
+    "enter": "Building",
+    "fit_stove": "Local",
+    "furnish": "Furnished prefab"
+   },
+   "path": "Prefabs/Buildings"
+  },
+  "Workshop/Characters/Briar-Scout-5d7b139/Briar-Scout": {
+   "grants": {
+    "direct_control": "Humanoid",
+    "hold_item": "Humanoid",
+    "interact": "Humanoid",
+    "meet_needs": "Humanoid",
+    "ride": "Humanoid",
+    "wear_armor": "Humanoid",
+    "wear_outfit": "Humanoid",
+    "work": "Humanoid"
+   },
+   "path": "Entities/People",
+   "variant": "Villager"
+  },
+  "Workshop/Characters/Oak-Pathfinder-67e1a5c/Oak-Pathfinder": {
+   "grants": {
+    "direct_control": "Humanoid",
+    "hold_item": "Humanoid",
+    "interact": "Humanoid",
+    "meet_needs": "Humanoid",
+    "ride": "Humanoid",
+    "wear_armor": "Humanoid",
+    "wear_outfit": "Humanoid",
+    "work": "Humanoid"
+   },
+   "path": "Entities/People",
+   "variant": "Villager"
+  },
+  "Workshop/Characters/Orchard-aef525f/Orchard": {
+   "grants": {
+    "direct_control": "Humanoid",
+    "hold_item": "Humanoid",
+    "interact": "Humanoid",
+    "meet_needs": "Humanoid",
+    "ride": "Humanoid",
+    "wear_armor": "Humanoid",
+    "wear_outfit": "Humanoid",
+    "work": "Humanoid"
+   },
+   "path": "Entities/People",
+   "variant": "Villager"
+  },
+  "Workshop/Characters/Town-villager-4b96355/Town-villager": {
+   "grants": {
+    "direct_control": "Humanoid",
+    "hold_item": "Humanoid",
+    "interact": "Humanoid",
+    "meet_needs": "Humanoid",
+    "ride": "Humanoid",
+    "wear_armor": "Humanoid",
+    "wear_outfit": "Humanoid",
+    "work": "Humanoid"
+   },
+   "path": "Entities/People",
+   "variant": "Villager"
+  },
+  "Workshop/Characters/Warden-13eb74f/Warden": {
+   "grants": {
+    "direct_control": "Humanoid",
+    "hold_item": "Humanoid",
+    "interact": "Humanoid",
+    "meet_needs": "Humanoid",
+    "ride": "Humanoid",
+    "wear_armor": "Humanoid",
+    "wear_outfit": "Humanoid",
+    "work": "Humanoid"
+   },
+   "path": "Entities/People",
+   "variant": "Villager"
+  },
+  "Workshop/Game/assets/armor": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Torso"
+  },
+  "Workshop/Game/assets/ashfall": {
+   "grants": {
+    "accept_feed": "Mount",
+    "carry_rider": "Mount",
+    "jump": "Mount",
+    "pull_cart": "Mount",
+    "swim": "Mount",
+    "tie": "Mount",
+    "yield_carcass": "Game animal"
+   },
+   "path": "Entities/Animals/Mammals/Horse"
+  },
+  "Workshop/Game/assets/bandage": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Visual effects"
+  },
+  "Workshop/Game/assets/blood": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Visual effects"
+  },
+  "Workshop/Game/assets/boards": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Processed materials"
+  },
+  "Workshop/Game/assets/burgh": {
+   "grants": {
+    "supply_outfit": "Outfit model"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Game/assets/cat": {
+   "grants": {
+    "roam": "Local"
+   },
+   "path": "Entities/Animals/Mammals"
+  },
+  "Workshop/Game/assets/courser": {
+   "grants": {
+    "accept_feed": "Mount",
+    "carry_rider": "Mount",
+    "jump": "Mount",
+    "pull_cart": "Mount",
+    "swim": "Mount",
+    "tie": "Mount",
+    "yield_carcass": "Game animal"
+   },
+   "path": "Entities/Animals/Mammals/Horse"
+  },
+  "Workshop/Game/assets/coveredwagon": {
+   "grants": {
+    "fit_wheels": "Cargo vehicle",
+    "remove_cover": "Local",
+    "ride_cart": "Cargo vehicle",
+    "store": "Cargo vehicle",
+    "towable": "Cargo vehicle"
+   },
+   "path": "Transportation/Wagons"
+  },
+  "Workshop/Game/assets/croft": {
+   "grants": {
+    "supply_outfit": "Outfit model"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Game/assets/curves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Walls"
+  },
+  "Workshop/Game/assets/dray": {
+   "grants": {
+    "add_cover": "Local",
+    "fit_wheels": "Cargo vehicle",
+    "ride_cart": "Cargo vehicle",
+    "store": "Cargo vehicle",
+    "towable": "Cargo vehicle"
+   },
+   "path": "Transportation/Carts"
+  },
+  "Workshop/Game/assets/dunecoil": {
+   "grants": {
+    "bite": "Local",
+    "roam": "Wildlife"
+   },
+   "path": "Entities/Animals/Reptiles"
+  },
+  "Workshop/Game/assets/earthblock": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Walls"
+  },
+  "Workshop/Game/assets/eel": {
+   "grants": {
+    "catch": "Local",
+    "stock_eel": "Local"
+   },
+   "path": "Entities/Animals/Fish"
+  },
+  "Workshop/Game/assets/forestkit": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Model kits"
+  },
+  "Workshop/Game/assets/fragments": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Animal products"
+  },
+  "Workshop/Game/assets/gobbler": {
+   "grants": {
+    "roam": "Herd",
+    "yield_carcass": "Game animal"
+   },
+   "path": "Entities/Animals/Birds"
+  },
+  "Workshop/Game/assets/goblin": {
+   "display": "Goblin",
+   "grants": {
+    "built_in_staff": "Local",
+    "direct_control": "Humanoid",
+    "hold_item": "Humanoid",
+    "interact": "Humanoid",
+    "meet_needs": "Humanoid",
+    "ride": "Humanoid",
+    "wear_armor": "Humanoid",
+    "wear_outfit": "Humanoid",
+    "work": "Humanoid"
+   },
+   "path": "Entities/People"
+  },
+  "Workshop/Game/assets/groundItems": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Model kits"
+  },
+  "Workshop/Game/assets/hen": {
+   "grants": {
+    "accept_grain": "Local",
+    "roam": "Herd",
+    "yield_carcass": "Game animal"
+   },
+   "path": "Entities/Animals/Birds"
+  },
+  "Workshop/Game/assets/hero": {
+   "grants": {
+    "direct_control": "Humanoid",
+    "hold_item": "Humanoid",
+    "interact": "Humanoid",
+    "meet_needs": "Humanoid",
+    "ride": "Humanoid",
+    "wear_armor": "Humanoid",
+    "wear_outfit": "Humanoid",
+    "work": "Humanoid"
+   },
+   "path": "Entities/People",
+   "variant": "Villager"
+  },
+  "Workshop/Game/assets/ironwheel": {
+   "grants": {
+    "fit_iron_wheels": "Local"
+   },
+   "path": "Transportation/Wheels"
+  },
+  "Workshop/Game/assets/kit": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Model kits"
+  },
+  "Workshop/Game/assets/lakebed": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Water/Lakebed"
+  },
+  "Workshop/Game/assets/leadline": {
+   "grants": {
+    "show_hitch": "Hitch model"
+   },
+   "path": "Transportation/Harnesses"
+  },
+  "Workshop/Game/assets/longbow": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Ranged"
+  },
+  "Workshop/Game/assets/manger": {
+   "grants": {
+    "fill_trough": "Local"
+   },
+   "path": "Agriculture/Feeding stations"
+  },
+  "Workshop/Game/assets/morel": {
+   "grants": {
+    "roam": "Wildlife"
+   },
+   "path": "Entities/Fantasy creatures"
+  },
+  "Workshop/Game/assets/mossring": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Furniture & fixtures/Decorations"
+  },
+  "Workshop/Game/assets/orchardbed": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Furniture & fixtures/Decorations"
+  },
+  "Workshop/Game/assets/piplet": {
+   "grants": {
+    "roam": "Wildlife"
+   },
+   "path": "Entities/Fantasy creatures"
+  },
+  "Workshop/Game/assets/pond_frog": {
+   "grants": {
+    "catch": "Aquatic life"
+   },
+   "path": "Entities/Animals/Amphibians"
+  },
+  "Workshop/Game/assets/pond_koi": {
+   "grants": {
+    "catch": "Aquatic life"
+   },
+   "path": "Entities/Animals/Fish"
+  },
+  "Workshop/Game/assets/pond_leaves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Aquatic plants"
+  },
+  "Workshop/Game/assets/pond_perch": {
+   "grants": {
+    "catch": "Aquatic life"
+   },
+   "path": "Entities/Animals/Fish"
+  },
+  "Workshop/Game/assets/pond_turtle": {
+   "grants": {
+    "catch": "Aquatic life"
+   },
+   "path": "Entities/Animals/Reptiles"
+  },
+  "Workshop/Game/assets/remains": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Carcasses"
+  },
+  "Workshop/Game/assets/river_birch": {
+   "grants": {
+    "collect_generated_wood": "River wood"
+   },
+   "path": "Environment/Water/Aquatic debris"
+  },
+  "Workshop/Game/assets/river_snag": {
+   "grants": {
+    "collect_generated_wood": "River wood"
+   },
+   "path": "Environment/Water/Aquatic debris"
+  },
+  "Workshop/Game/assets/river_twig": {
+   "grants": {
+    "collect_generated_wood": "River wood"
+   },
+   "path": "Environment/Water/Aquatic debris"
+  },
+  "Workshop/Game/assets/shoal": {
+   "grants": {
+    "catch": "Aquatic life"
+   },
+   "path": "Entities/Animals/Fish"
+  },
+  "Workshop/Game/assets/stag": {
+   "grants": {
+    "roam": "Herd",
+    "yield_carcass": "Game animal"
+   },
+   "path": "Entities/Animals/Mammals"
+  },
+  "Workshop/Game/assets/stovekit": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Model kits"
+  },
+  "Workshop/Game/assets/support": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Structural supports/Posts"
+  },
+  "Workshop/Game/assets/timberlog": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Raw materials/Wood"
+  },
+  "Workshop/Game/assets/truffle": {
+   "grants": {
+    "roam": "Wildlife"
+   },
+   "path": "Entities/Fantasy creatures"
+  },
+  "Workshop/Game/assets/waterkit": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Model kits"
+  },
+  "Workshop/Game/assets/yoke": {
+   "grants": {
+    "show_hitch": "Hitch model"
+   },
+   "path": "Transportation/Harnesses"
+  },
+  "Workshop/Imports/Dead-Tree-ff1d656/Dead-Tree": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Test assets"
+  },
+  "Workshop/Meadow/Grass - Sedge/sedge0": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Grasses",
+   "variant": "Sedge"
+  },
+  "Workshop/Meadow/Grass - Sedge/sedge1": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Grasses",
+   "variant": "Sedge"
+  },
+  "Workshop/Meadow/Grass - Sedge/sedge2": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Grasses",
+   "variant": "Sedge"
+  },
+  "Workshop/Meadow/Grass - Sedge/sedge3": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Grasses",
+   "variant": "Sedge"
+  },
+  "Workshop/Meadow/Grass - Sedge/sedge4": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Grasses",
+   "variant": "Sedge"
+  },
+  "Workshop/Meadow/Grass - Sedge/sedge5": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Grasses",
+   "variant": "Sedge"
+  },
+  "Workshop/Meadow/Grass - Sedge/sedge6": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Grasses",
+   "variant": "Sedge"
+  },
+  "Workshop/Meadow/Grass - Sedge/sedge7": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Grasses",
+   "variant": "Sedge"
+  },
+  "Workshop/Meadow/Grass - Sedge/sedge8": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Grasses",
+   "variant": "Sedge"
+  },
+  "Workshop/Meadow/Grass - Sedge/sedge9": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Grasses",
+   "variant": "Sedge"
+  },
+  "Workshop/Meadow/flowers/flowers0": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Flowers",
+   "variant": "Flowers"
+  },
+  "Workshop/Meadow/flowers/flowers1": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Flowers",
+   "variant": "Flowers"
+  },
+  "Workshop/Meadow/flowers/flowers2": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Flowers",
+   "variant": "Flowers"
+  },
+  "Workshop/Meadow/flowers/flowers3": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Flowers",
+   "variant": "Flowers"
+  },
+  "Workshop/Meadow/flowers/flowers4": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Flowers",
+   "variant": "Flowers"
+  },
+  "Workshop/Meadow/flowers/flowers5": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Flowers",
+   "variant": "Flowers"
+  },
+  "Workshop/Meadow/flowers/flowers6": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Flowers",
+   "variant": "Flowers"
+  },
+  "Workshop/Meadow/flowers/flowers7": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Flowers",
+   "variant": "Flowers"
+  },
+  "Workshop/Meadow/flowers/flowers8": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Flowers",
+   "variant": "Flowers"
+  },
+  "Workshop/Meadow/flowers/flowers9": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Flowers",
+   "variant": "Flowers"
+  },
+  "Workshop/Meadow/rock/rock0": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Geology/Rock",
+   "variant": "Rock"
+  },
+  "Workshop/Meadow/rock/rock1": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Geology/Rock",
+   "variant": "Rock"
+  },
+  "Workshop/Meadow/rock/rock2": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Geology/Rock",
+   "variant": "Rock"
+  },
+  "Workshop/Meadow/rock/rock3": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Geology/Rock",
+   "variant": "Rock"
+  },
+  "Workshop/Meadow/rock/rock4": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Geology/Rock",
+   "variant": "Rock"
+  },
+  "Workshop/Meadow/rock/rock5": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Geology/Rock",
+   "variant": "Rock"
+  },
+  "Workshop/Meadow/rock/rock6": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Geology/Rock",
+   "variant": "Rock"
+  },
+  "Workshop/Meadow/rock/rock7": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Geology/Rock",
+   "variant": "Rock"
+  },
+  "Workshop/Meadow/rock/rock8": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Geology/Rock",
+   "variant": "Rock"
+  },
+  "Workshop/Meadow/rock/rock9": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Geology/Rock",
+   "variant": "Rock"
+  },
+  "Workshop/Parts/bastion/bastion": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Fortifications"
+  },
+  "Workshop/Parts/bird/bird": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Entities/Animals/Birds"
+  },
+  "Workshop/Parts/block/block": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Walls"
+  },
+  "Workshop/Parts/bowl/bowl": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Furniture & fixtures/Cooking"
+  },
+  "Workshop/Parts/braced/braced": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Structural supports/Braces"
+  },
+  "Workshop/Parts/crownbar/crownbar": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Structural supports/Beams"
+  },
+  "Workshop/Parts/curveband/curveband": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Walls"
+  },
+  "Workshop/Parts/curvefloor/curvefloor": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Floors"
+  },
+  "Workshop/Parts/curvewall/curvewall": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Walls"
+  },
+  "Workshop/Parts/cutband/cutband": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Walls"
+  },
+  "Workshop/Parts/cutfloor/cutfloor": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Floors"
+  },
+  "Workshop/Parts/cutwall/cutwall": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Walls"
+  },
+  "Workshop/Parts/drift/drift": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Water/Aquatic debris"
+  },
+  "Workshop/Parts/drop/drop": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Visual effects"
+  },
+  "Workshop/Parts/flowers/flowers": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Flowers"
+  },
+  "Workshop/Parts/fortgate/fortgate": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Fortifications"
+  },
+  "Workshop/Parts/hawk/hawk": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Entities/Animals/Birds"
+  },
+  "Workshop/Parts/header/header": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Structural supports/Beams"
+  },
+  "Workshop/Parts/hoe/hoe": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Agriculture/Farm equipment"
+  },
+  "Workshop/Parts/house/house": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Prefabs/Buildings"
+  },
+  "Workshop/Parts/ironpost/ironpost": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Structural supports/Posts"
+  },
+  "Workshop/Parts/kelp/kelp": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Aquatic plants"
+  },
+  "Workshop/Parts/lily/lily": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Vegetation/Aquatic plants"
+  },
+  "Workshop/Parts/logpillar/logpillar": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Structural supports/Posts"
+  },
+  "Workshop/Parts/lowwall/lowwall": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Walls"
+  },
+  "Workshop/Parts/oakpost/oakpost": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Structural supports/Posts"
+  },
+  "Workshop/Parts/peaked0/peaked0": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/peaked1/peaked1": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/peaked2/peaked2": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/peaked3/peaked3": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/peaked4/peaked4": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/peaked5/peaked5": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/pebbles/pebbles": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Geology/Pebbles"
+  },
+  "Workshop/Parts/pediment/pediment": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/pool/pool": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Water/Water surface"
+  },
+  "Workshop/Parts/ridge0/ridge0": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/ridge1/ridge1": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/ridge2/ridge2": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/ridge3/ridge3": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/ridge4/ridge4": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/ridge5/ridge5": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/ripple/ripple": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Visual effects"
+  },
+  "Workshop/Parts/roundpost/roundpost": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Structural supports/Posts"
+  },
+  "Workshop/Parts/shell/shell": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Water/Aquatic debris"
+  },
+  "Workshop/Parts/shore/shore": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Water/Shoreline"
+  },
+  "Workshop/Parts/stonecrest/stonecrest": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/stonepost/stonepost": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Structural supports/Posts"
+  },
+  "Workshop/Parts/stonerail/stonerail": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Railings and fences"
+  },
+  "Workshop/Parts/stovecap/stovecap": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Furniture & fixtures/Cooking"
+  },
+  "Workshop/Parts/stovepipe/stovepipe": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Furniture & fixtures/Cooking"
+  },
+  "Workshop/Parts/tower/tower": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Prefabs/Buildings"
+  },
+  "Workshop/Parts/watergrid/watergrid": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Environment/Water/Water surface"
+  },
+  "Workshop/Parts/woodcrest/woodcrest": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Roofs"
+  },
+  "Workshop/Parts/woodrail/woodrail": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Construction/Railings and fences"
+  },
+  "Workshop/Reliefs/Lake-1-0566892/Lake-1-0566892": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Prefabs/Scenes"
+  },
+  "Workshop/Scenes/Layout-03227d3/Scene": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Prefabs/Scenes"
+  },
+  "Workshop/Scenes/Market-c4b1ea5/Scene": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Prefabs/Scenes"
+  },
+  "Workshop/Scenes/Orchard-lane-875e9ee/Scene": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Prefabs/Scenes"
+  },
+  "Workshop/Scenes/Willow-Row-d3a5fea/Scene": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Prefabs/Scenes"
+  },
+  "Workshop/Variants/New-part-2cdb609/New-part": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Development/Test assets"
+  },
+  "Workshop/Wardrobe/Armor/Basalt Stoneguard": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Torso"
+  },
+  "Workshop/Wardrobe/Armor/Bronze Cuirass": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Torso"
+  },
+  "Workshop/Wardrobe/Armor/Copper Sunplate": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Torso"
+  },
+  "Workshop/Wardrobe/Armor/Cotton Gambeson": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Torso"
+  },
+  "Workshop/Wardrobe/Armor/Flint Shard Coat": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Torso"
+  },
+  "Workshop/Wardrobe/Armor/Iron Brigandine": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Torso"
+  },
+  "Workshop/Wardrobe/Armor/Leather Jack": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Torso"
+  },
+  "Workshop/Wardrobe/Armor/Oak Lamellar": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Torso"
+  },
+  "Workshop/Wardrobe/Armor/Obsidian Night Scales": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Torso"
+  },
+  "Workshop/Wardrobe/Armor/Steel High Plate": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Torso"
+  },
+  "Workshop/Wardrobe/Boots/Abbey Boots": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Workshop/Wardrobe/Boots/Ashen Boots": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Workshop/Wardrobe/Boots/Copper Boots": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Workshop/Wardrobe/Boots/Corsair Boots": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Workshop/Wardrobe/Boots/Crimson Boots": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Workshop/Wardrobe/Boots/Diver Boots": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Workshop/Wardrobe/Boots/Ironclad Boots": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Workshop/Wardrobe/Boots/Orchid Boots": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Workshop/Wardrobe/Boots/Ranger Boots": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Workshop/Wardrobe/Boots/Regal Boots": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Workshop/Wardrobe/Boots/Snowbound Boots": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Workshop/Wardrobe/Boots/Thorn Boots": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Workshop/Wardrobe/Boots/Tide Boots": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Workshop/Wardrobe/Boots/Winter Boots": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Feet"
+  },
+  "Workshop/Wardrobe/Capes/Abbey Cape": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Capes"
+  },
+  "Workshop/Wardrobe/Capes/Ashen Cape": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Capes"
+  },
+  "Workshop/Wardrobe/Capes/Copper Cape": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Capes"
+  },
+  "Workshop/Wardrobe/Capes/Crimson Cape": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Capes"
+  },
+  "Workshop/Wardrobe/Capes/Orchid Cape": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Capes"
+  },
+  "Workshop/Wardrobe/Capes/Thorn Cape": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Capes"
+  },
+  "Workshop/Wardrobe/Capes/Tide Cape": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Capes"
+  },
+  "Workshop/Wardrobe/Capes/Winter Cape": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Capes"
+  },
+  "Workshop/Wardrobe/Clothing/Dawn Tabard": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Clothing"
+  },
+  "Workshop/Wardrobe/Clothing/Dune Wrap": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Clothing"
+  },
+  "Workshop/Wardrobe/Clothing/Festival Vest": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Clothing"
+  },
+  "Workshop/Wardrobe/Clothing/Frost Mantle": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Clothing"
+  },
+  "Workshop/Wardrobe/Clothing/Healer Robe": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Clothing"
+  },
+  "Workshop/Wardrobe/Clothing/Pine Doublet": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Clothing"
+  },
+  "Workshop/Wardrobe/Clothing/Plum Overcoat": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Clothing"
+  },
+  "Workshop/Wardrobe/Clothing/Scale Jerkin": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Clothing"
+  },
+  "Workshop/Wardrobe/Clothing/Smith Apron": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Clothing"
+  },
+  "Workshop/Wardrobe/Clothing/Storm Sailor": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Clothing"
+  },
+  "Workshop/Wardrobe/Earrings/Garnet Drops": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Earrings/Jade Studs": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Earrings/Pearl Tears": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Earrings/Sea Hoops": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Earrings/Sun Rings": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Earrings/Violet Stars": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Equipment/Arrow Quiver": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Ranged"
+  },
+  "Workshop/Wardrobe/Equipment/Camp Bedroll": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Attachments"
+  },
+  "Workshop/Wardrobe/Equipment/Miners Lamp": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Furniture & fixtures/Lighting"
+  },
+  "Workshop/Wardrobe/Equipment/Survey Roll": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Tools"
+  },
+  "Workshop/Wardrobe/Equipment/Tinker Rig": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Tools"
+  },
+  "Workshop/Wardrobe/Equipment/Wardens Shield": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Shields"
+  },
+  "Workshop/Wardrobe/Glasses/Brass Readers": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Eyewear"
+  },
+  "Workshop/Wardrobe/Glasses/Guild Squares": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Eyewear"
+  },
+  "Workshop/Wardrobe/Glasses/Monocle": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Eyewear"
+  },
+  "Workshop/Wardrobe/Glasses/Night Lenses": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Eyewear"
+  },
+  "Workshop/Wardrobe/Glasses/Rose Pince Nez": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Eyewear"
+  },
+  "Workshop/Wardrobe/Glasses/Scholar Rounds": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Eyewear"
+  },
+  "Workshop/Wardrobe/Gloves/Abbey Gloves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Workshop/Wardrobe/Gloves/Ashen Gloves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Workshop/Wardrobe/Gloves/Copper Gloves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Workshop/Wardrobe/Gloves/Corsair Gloves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Workshop/Wardrobe/Gloves/Crimson Gloves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Workshop/Wardrobe/Gloves/Diver Gloves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Workshop/Wardrobe/Gloves/Ironclad Gloves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Workshop/Wardrobe/Gloves/Orchid Gloves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Workshop/Wardrobe/Gloves/Ranger Gloves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Workshop/Wardrobe/Gloves/Regal Gloves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Workshop/Wardrobe/Gloves/Snowbound Gloves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Workshop/Wardrobe/Gloves/Thorn Gloves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Workshop/Wardrobe/Gloves/Tide Gloves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Workshop/Wardrobe/Gloves/Winter Gloves": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Armor/Hands"
+  },
+  "Workshop/Wardrobe/Hairstyles/Braided Crown": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Hair"
+  },
+  "Workshop/Wardrobe/Hairstyles/Crop": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Hair"
+  },
+  "Workshop/Wardrobe/Hairstyles/Curly Bob": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Hair"
+  },
+  "Workshop/Wardrobe/Hairstyles/High Knot": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Hair"
+  },
+  "Workshop/Wardrobe/Hairstyles/Lion Mane": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Hair"
+  },
+  "Workshop/Wardrobe/Hairstyles/Long Ponytail": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Hair"
+  },
+  "Workshop/Wardrobe/Hairstyles/Mohawk": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Hair"
+  },
+  "Workshop/Wardrobe/Hairstyles/Monk Tonsure": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Hair"
+  },
+  "Workshop/Wardrobe/Hairstyles/Pageboy": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Hair"
+  },
+  "Workshop/Wardrobe/Hairstyles/Side Shave": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Hair"
+  },
+  "Workshop/Wardrobe/Hairstyles/Swept Fringe": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Hair"
+  },
+  "Workshop/Wardrobe/Hairstyles/Twin Braids": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Hair"
+  },
+  "Workshop/Wardrobe/Handcuffs/Bronze Shackles": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Restraints"
+  },
+  "Workshop/Wardrobe/Handcuffs/Iron Handcuffs": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Restraints"
+  },
+  "Workshop/Wardrobe/Handcuffs/Prison Irons": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Restraints"
+  },
+  "Workshop/Wardrobe/Handcuffs/Rune Manacles": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Restraints"
+  },
+  "Workshop/Wardrobe/Hats/Bard Beret": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hats"
+  },
+  "Workshop/Wardrobe/Hats/Briar Ranger": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hats"
+  },
+  "Workshop/Wardrobe/Hats/Cooks Toque": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hats"
+  },
+  "Workshop/Wardrobe/Hats/Copper Prospector": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hats"
+  },
+  "Workshop/Wardrobe/Hats/Forge Visor": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hats"
+  },
+  "Workshop/Wardrobe/Hats/Frost Trapper": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hats"
+  },
+  "Workshop/Wardrobe/Hats/Harbor Captain": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hats"
+  },
+  "Workshop/Wardrobe/Hats/Night Wizard": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hats"
+  },
+  "Workshop/Wardrobe/Hats/Royal Circlet": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hats"
+  },
+  "Workshop/Wardrobe/Hats/Sun Pilgrim": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hats"
+  },
+  "Workshop/Wardrobe/Hoods/Abbey Hood": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hoods"
+  },
+  "Workshop/Wardrobe/Hoods/Ashen Hood": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hoods"
+  },
+  "Workshop/Wardrobe/Hoods/Copper Hood": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hoods"
+  },
+  "Workshop/Wardrobe/Hoods/Crimson Hood": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hoods"
+  },
+  "Workshop/Wardrobe/Hoods/Orchid Hood": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hoods"
+  },
+  "Workshop/Wardrobe/Hoods/Thorn Hood": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hoods"
+  },
+  "Workshop/Wardrobe/Hoods/Tide Hood": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hoods"
+  },
+  "Workshop/Wardrobe/Hoods/Winter Hood": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Headwear/Hoods"
+  },
+  "Workshop/Wardrobe/Materials/Basalt": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Raw materials/Stone"
+  },
+  "Workshop/Wardrobe/Materials/Bronze": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Raw materials/Metals"
+  },
+  "Workshop/Wardrobe/Materials/Copper": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Raw materials/Metals"
+  },
+  "Workshop/Wardrobe/Materials/Cotton": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Raw materials/Fibers"
+  },
+  "Workshop/Wardrobe/Materials/Flint": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Raw materials/Stone"
+  },
+  "Workshop/Wardrobe/Materials/Iron": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Raw materials/Metals"
+  },
+  "Workshop/Wardrobe/Materials/Leather": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Processed materials"
+  },
+  "Workshop/Wardrobe/Materials/Oak": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Raw materials/Wood"
+  },
+  "Workshop/Wardrobe/Materials/Obsidian": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Raw materials/Stone"
+  },
+  "Workshop/Wardrobe/Materials/Steel": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Resources/Raw materials/Metals"
+  },
+  "Workshop/Wardrobe/Mustaches/Braided Whiskers": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Facial hair"
+  },
+  "Workshop/Wardrobe/Mustaches/Duelist": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Hair"
+  },
+  "Workshop/Wardrobe/Mustaches/Forked Beard": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Facial hair"
+  },
+  "Workshop/Wardrobe/Mustaches/Handlebar": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Facial hair"
+  },
+  "Workshop/Wardrobe/Mustaches/Horseshoe": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Facial hair"
+  },
+  "Workshop/Wardrobe/Mustaches/Imperial": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Facial hair"
+  },
+  "Workshop/Wardrobe/Mustaches/Pencil": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Facial hair"
+  },
+  "Workshop/Wardrobe/Mustaches/Walrus": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Facial hair"
+  },
+  "Workshop/Wardrobe/Necklaces/Amber Sun": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Necklaces/Amethyst Rosary": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Necklaces/Frost Rune": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Necklaces/Ivy Heart": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Necklaces/Pearl Collar": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Necklaces/Raven Fang": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Necklaces/Ruby Reliquary": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Necklaces/Tide Sapphire": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Rings/Azure Knot": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Rings/Jade Signet": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Rings/Moonstone Pair": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Rings/Royal Ruby": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Rings/Violet Seal": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Jewelry"
+  },
+  "Workshop/Wardrobe/Sets/Abbey Keeper": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Bell Tower Spy": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Copper Delver": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Dawn Lancer": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Fen Hunter": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Frost Seer": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Guild Treasurer": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Iron Marshal": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Marsh Prisoner": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Mountain Pilgrim": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Pine Warden": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/River Bard": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Road Scholar": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Rose Queen": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Salt Corsair": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Star Reader": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Stonebreaker": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Tournament Page": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Village Smith": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Sets/Winter Guard": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Appearance/Outfit presets"
+  },
+  "Workshop/Wardrobe/Shields/Basalt Tower Shield": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Shields"
+  },
+  "Workshop/Wardrobe/Shields/Bronze Aspis": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Shields"
+  },
+  "Workshop/Wardrobe/Shields/Copper Sun Disc": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Shields"
+  },
+  "Workshop/Wardrobe/Shields/Cotton Padded Targe": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Shields"
+  },
+  "Workshop/Wardrobe/Shields/Flint Buckler": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Shields"
+  },
+  "Workshop/Wardrobe/Shields/Iron Heater": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Shields"
+  },
+  "Workshop/Wardrobe/Shields/Leather Hide Shield": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Shields"
+  },
+  "Workshop/Wardrobe/Shields/Oak Roundshield": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Shields"
+  },
+  "Workshop/Wardrobe/Shields/Obsidian Raven Kite": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Shields"
+  },
+  "Workshop/Wardrobe/Shields/Steel Lion Kite": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Shields"
+  },
+  "Workshop/Wardrobe/Weapons/Basalt Axe": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Axe"
+  },
+  "Workshop/Wardrobe/Weapons/Basalt Dagger": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Dagger"
+  },
+  "Workshop/Wardrobe/Weapons/Basalt Mace": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Mace"
+  },
+  "Workshop/Wardrobe/Weapons/Basalt Spear": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Spear"
+  },
+  "Workshop/Wardrobe/Weapons/Basalt Sword": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Sword"
+  },
+  "Workshop/Wardrobe/Weapons/Basalt War Hammer": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/War Hammer"
+  },
+  "Workshop/Wardrobe/Weapons/Bronze Axe": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Axe",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Axe"
+  },
+  "Workshop/Wardrobe/Weapons/Bronze Dagger": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Dagger",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Dagger"
+  },
+  "Workshop/Wardrobe/Weapons/Bronze Mace": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Mace",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Mace"
+  },
+  "Workshop/Wardrobe/Weapons/Bronze Spear": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Spear",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Spear"
+  },
+  "Workshop/Wardrobe/Weapons/Bronze Sword": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Sword",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Sword"
+  },
+  "Workshop/Wardrobe/Weapons/Bronze War Hammer": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/War Hammer",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt War Hammer"
+  },
+  "Workshop/Wardrobe/Weapons/Copper Axe": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Axe",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Axe"
+  },
+  "Workshop/Wardrobe/Weapons/Copper Dagger": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Dagger",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Dagger"
+  },
+  "Workshop/Wardrobe/Weapons/Copper Mace": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Mace",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Mace"
+  },
+  "Workshop/Wardrobe/Weapons/Copper Spear": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Spear",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Spear"
+  },
+  "Workshop/Wardrobe/Weapons/Copper Sword": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Sword",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Sword"
+  },
+  "Workshop/Wardrobe/Weapons/Copper War Hammer": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/War Hammer",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt War Hammer"
+  },
+  "Workshop/Wardrobe/Weapons/Flint Axe": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Axe",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Axe"
+  },
+  "Workshop/Wardrobe/Weapons/Flint Dagger": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Dagger",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Dagger"
+  },
+  "Workshop/Wardrobe/Weapons/Flint Mace": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Mace",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Mace"
+  },
+  "Workshop/Wardrobe/Weapons/Flint Spear": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Spear",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Spear"
+  },
+  "Workshop/Wardrobe/Weapons/Flint Sword": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Sword",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Sword"
+  },
+  "Workshop/Wardrobe/Weapons/Flint War Hammer": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/War Hammer",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt War Hammer"
+  },
+  "Workshop/Wardrobe/Weapons/Iron Axe": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Axe",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Axe"
+  },
+  "Workshop/Wardrobe/Weapons/Iron Dagger": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Dagger",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Dagger"
+  },
+  "Workshop/Wardrobe/Weapons/Iron Mace": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Mace",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Mace"
+  },
+  "Workshop/Wardrobe/Weapons/Iron Spear": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Spear",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Spear"
+  },
+  "Workshop/Wardrobe/Weapons/Iron Sword": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Sword",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Sword"
+  },
+  "Workshop/Wardrobe/Weapons/Iron War Hammer": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/War Hammer",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt War Hammer"
+  },
+  "Workshop/Wardrobe/Weapons/Oak Axe": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Axe",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Axe"
+  },
+  "Workshop/Wardrobe/Weapons/Oak Dagger": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Dagger",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Dagger"
+  },
+  "Workshop/Wardrobe/Weapons/Oak Mace": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Mace",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Mace"
+  },
+  "Workshop/Wardrobe/Weapons/Oak Spear": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Spear",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Spear"
+  },
+  "Workshop/Wardrobe/Weapons/Oak Sword": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Sword",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Sword"
+  },
+  "Workshop/Wardrobe/Weapons/Oak War Hammer": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/War Hammer",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt War Hammer"
+  },
+  "Workshop/Wardrobe/Weapons/Obsidian Axe": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Axe",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Axe"
+  },
+  "Workshop/Wardrobe/Weapons/Obsidian Dagger": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Dagger",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Dagger"
+  },
+  "Workshop/Wardrobe/Weapons/Obsidian Mace": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Mace",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Mace"
+  },
+  "Workshop/Wardrobe/Weapons/Obsidian Spear": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Spear",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Spear"
+  },
+  "Workshop/Wardrobe/Weapons/Obsidian Sword": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Sword",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Sword"
+  },
+  "Workshop/Wardrobe/Weapons/Obsidian War Hammer": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/War Hammer",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt War Hammer"
+  },
+  "Workshop/Wardrobe/Weapons/Steel Axe": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Axe",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Axe"
+  },
+  "Workshop/Wardrobe/Weapons/Steel Dagger": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Dagger",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Dagger"
+  },
+  "Workshop/Wardrobe/Weapons/Steel Mace": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Mace",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Mace"
+  },
+  "Workshop/Wardrobe/Weapons/Steel Spear": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Spear",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Spear"
+  },
+  "Workshop/Wardrobe/Weapons/Steel Sword": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/Sword",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt Sword"
+  },
+  "Workshop/Wardrobe/Weapons/Steel War Hammer": {
+   "grants": {
+    "place_model": "Visual prop"
+   },
+   "path": "Equipment/Weapons/Melee/War Hammer",
+   "variant": "Workshop/Wardrobe/Weapons/Basalt War Hammer"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+units("m")
+villager_head_485768_ForgeVisor0 = box(0.654,0.661,0.253) | bevel(all,0.065,1) | move(0,0,1.722) | color(0.28235,0.34118,0.40784)
+villager_head_2b2736_ForgeVisor1 = box(0.657,0.09,0.172) | bevel(all,0.02,1) | move(0,-0.333,1.63) | color(0.16863,0.15294,0.21176)
+villager_head_6edacf_ForgeVisor2 = box(0.204,0.03,0.09) | bevel(all,0.009,1) | move(-0.145,-0.385,1.63) | color(0.43137,0.8549,0.81176)
+villager_head_6edacf_ForgeVisor3 = box(0.204,0.03,0.09) | bevel(all,0.009,1) | move(0.145,-0.385,1.63) | color(0.43137,0.8549,0.81176)
+villager_head_efb955_ForgeVisor4 = box(0.046,0.028,0.139) | move(0,-0.41,1.63) | color(0.93725,0.72549,0.33333)

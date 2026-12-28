@@ -1,0 +1,7 @@
+units("m")
+villager_body_623524_Hide = box(.16,.089,.182) | bevel(all,.039,2) | move(0,0,.095) | color(.385,.208,.141)
+villager_body_468c91_Enamel = box(.133,.099,.15) | bevel(all,.034,2) | move(0,0,.098) | color(.275,.55,.569)
+villager_body_a56136_Sling = box(.166,.108,.028) | bevel(all,.012,1) | move(0,0,.09) | color(.647,.38,.212)
+villager_body_efb955_Neck = cyl(.032,.039,segs=12,z0=.174) | color(.937,.725,.333)
+villager_body_884329_Stopper = cyl(.024,.023,segs=10,z0=.213) | color(.533,.263,.161)
+villager_body_efb955_Pin = box(.028,.117,.031) | bevel(all,.006,1) | move(0,0,.09) | color(.937,.725,.333)

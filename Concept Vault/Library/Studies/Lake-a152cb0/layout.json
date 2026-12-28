@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "kind": "tree",
+      "x": 3.84,
+      "y": -0.46,
+      "z": 0,
+      "yaw": 0,
+      "scale": 0.71,
+      "box": [
+        0.66719,
+        0.02949,
+        0.99375,
+        0.43077
+      ],
+      "alternatives": [
+        "pine",
+        "chest"
+      ]
+    },
+    {
+      "kind": "chair",
+      "x": 0.48,
+      "y": 0.84,
+      "z": 0,
+      "yaw": 0,
+      "scale": 1.76,
+      "box": [
+        0.50469,
+        0.16538,
+        0.57109,
+        0.39359
+      ],
+      "alternatives": [
+        "mug",
+        "villager"
+      ]
+    }
+  ],
+  "name": "Lake",
+  "reference": "library/Studies/Lake-a152cb0/Reference.png",
+  "depth": "library/Studies/Lake-a152cb0/Depth.png",
+  "span": 12.0
+}

@@ -1,0 +1,16 @@
+{
+  "category": "snow",
+  "box": [
+    0.79688,
+    0.0,
+    1.0,
+    0.33333
+  ],
+  "reference": "library/Studies/Lake-35a7e92/Reference.png",
+  "suggestions": [
+    "snow",
+    "soil",
+    "leaves"
+  ],
+  "file": "library/Textures/snow/Lake-35a7e92-3/Albedo.png"
+}

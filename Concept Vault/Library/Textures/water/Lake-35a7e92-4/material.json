@@ -1,0 +1,16 @@
+{
+  "category": "water",
+  "box": [
+    0.79688,
+    0.4,
+    1.0,
+    0.73333
+  ],
+  "reference": "library/Studies/Lake-35a7e92/Reference.png",
+  "suggestions": [
+    "water",
+    "grass",
+    "leaves"
+  ],
+  "file": "library/Textures/water/Lake-35a7e92-4/Albedo.png"
+}

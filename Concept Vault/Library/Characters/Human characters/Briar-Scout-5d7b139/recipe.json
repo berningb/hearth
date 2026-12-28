@@ -1,0 +1,21 @@
+{
+  "name": "Briar Scout",
+  "coat": "#31796d",
+  "hair": "#7c452d",
+  "skin": "#efae79",
+  "legs": "#543d36",
+  "wardHats": "Briar Ranger",
+  "wardClothing": "Pine Doublet",
+  "wardEquipment": "Trail Pack",
+  "wardGloves": "Ranger Gloves",
+  "wardBoots": "Ranger Boots",
+  "count": "1",
+  "seed": "1",
+  "beard": false,
+  "wearhelmet": false,
+  "wearchest": false,
+  "weargloves": false,
+  "wearlegs": false,
+  "wearboots": false,
+  "gear": []
+}

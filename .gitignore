@@ -1,25 +1,10 @@
 node_modules/
 .env*
 *.log
-/outputs/*
-!/outputs/Hearth.html
-/work/*
-!/work/*.js
-!/work/*.mjs
-!/work/*.cjs
-!/work/*.md
-!/work/*.glb
-!/work/*.sculta
-!/work/package*.json
-!/work/ui.html
-!/work/Notices.txt
-!/work/*Masters.ps1
-!/work/pack.ps1
-!/work/wall-masters/
-!/work/surface-masters/
-!/work/waterArt/
-!/work/roof[1-9].png
-!/work/floor[1-9].png
-!/work/wall*.png
-/dist/
-/.wrangler/
+__pycache__/
+/game/target/
+/game/work/
+/game/workshop/library/
+/Hearth.exe
+/Concept Vault/.obsidian/workspace*.json
+/Concept Vault/.trash/

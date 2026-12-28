@@ -1,0 +1,7 @@
+units("m")
+villager_head_c28a43_SunPilgrim0 = cone(0.55,0.53,0.045,segs=12,z0=1.617) | move(0,0,0) | color(0.76078,0.54118,0.26275)
+villager_head_ead58a_SunPilgrim1 = cone(0.543,0.186,0.212,segs=12,z0=1.66) | move(0,0,0) | color(0.91765,0.83529,0.54118)
+villager_head_cd613b_SunPilgrim2 = cone(0.278,0.196,0.047,segs=12,z0=1.827) | move(0,0,0) | color(0.80392,0.38039,0.23137)
+villager_head_673725_SunPilgrim3 = cone(0.095,0.03,0.069,segs=12,z0=1.87) | move(0,0,0) | color(0.40392,0.21569,0.1451)
+villager_head_d9a751_SunPilgrim4 = box(0.037,0.035,0.428) | move(-0.3,-0.224,1.41) | color(0.85098,0.6549,0.31765)
+villager_head_d9a751_SunPilgrim5 = box(0.037,0.035,0.428) | move(0.3,-0.224,1.41) | color(0.85098,0.6549,0.31765)

@@ -1,0 +1,11 @@
+[package]
+name = "hearth-materials"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+path = "lib.rs"
+
+[dependencies]
+bevy = { version = "0.16.1", default-features = false, features = ["bevy_pbr"] }

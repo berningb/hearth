@@ -1,0 +1,7 @@
+units("m")
+drift_714933_wood = cyl(.141,1.56,segs=9,axis=x) | move(0,0,.102) | color(.44,.29,.2)
+drift_d69758_cut = cyl(.111,1.57,segs=9,axis=x) | move(0,0,.102) | color(.84,.59,.35)
+drift_855231_ring = cyl(.058,1.58,segs=9,axis=x) | move(0,0,.102) | color(.52,.32,.19)
+drift_795335_limb = cyl(.065,.36,segs=7) | rot(25,48,0) | move(.23,-.045,.201) | color(.47,.33,.21)
+drift_82914c_moss = box(.61,.136,.052) | bevel(all,.02,1) | move(-.26,.002,.24) | color(.51,.57,.3)
+drift_657844_moss = box(.31,.16,.042) | bevel(all,.013,1) | move(-.44,.043,.221) | color(.4,.47,.27)

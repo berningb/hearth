@@ -1,0 +1,4 @@
+units("m")
+villager_body_499284_CampBedroll3 = cyl(.146,.714,segs=12) | rot(0,90,0) | move(0,.367,1.091) | color(0.28627,0.57255,0.51765)
+villager_body_673926_CampBedroll4 = cyl(.157,.065,segs=12) | rot(0,90,0) | move(-0.206,.367,1.091) | color(0.40392,0.22353,0.14902)
+villager_body_673926_CampBedroll5 = cyl(.157,.065,segs=12) | rot(0,90,0) | move(0.206,.367,1.091) | color(0.40392,0.22353,0.14902)

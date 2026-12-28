@@ -1,0 +1,7 @@
+units("m")
+villager_head_994535_FrostTrapper0 = box(0.659,0.663,0.228) | bevel(all,0.079,1) | move(0,0,1.72) | color(0.6,0.27059,0.20784)
+villager_head_f7d399_FrostTrapper1 = box(0.68,0.11,0.169) | bevel(all,0.037,1) | move(0,-0.302,1.66) | color(0.96863,0.82745,0.6)
+villager_head_65382c_FrostTrapper2 = box(0.107,0.41,0.362) | bevel(all,0.041,1) | move(-0.31,0.016,1.492) | color(0.39608,0.21961,0.17255)
+villager_head_e2b777_FrostTrapper3 = box(0.11,0.068,0.12) | bevel(all,0.024,1) | move(-0.31,-0.192,1.407) | color(0.88627,0.71765,0.46667)
+villager_head_65382c_FrostTrapper4 = box(0.107,0.41,0.362) | bevel(all,0.041,1) | move(0.31,0.016,1.492) | color(0.39608,0.21961,0.17255)
+villager_head_e2b777_FrostTrapper5 = box(0.11,0.068,0.12) | bevel(all,0.024,1) | move(0.31,-0.192,1.407) | color(0.88627,0.71765,0.46667)

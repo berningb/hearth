@@ -1,0 +1,16 @@
+{
+  "category": "wood-planks",
+  "box": [
+    0.0,
+    0.4,
+    0.20312,
+    0.73333
+  ],
+  "reference": "library/Studies/Lake-35a7e92/Reference.png",
+  "suggestions": [
+    "wood planks",
+    "leather",
+    "clay tiles"
+  ],
+  "file": "library/Textures/wood-planks/Lake-35a7e92-2/Albedo.png"
+}

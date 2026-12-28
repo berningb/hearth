@@ -1,0 +1,7 @@
+units("m")
+villager_head_392949_NightWizard0 = cyl(0.525,0.058,segs=12,z0=1.63) | move(0,0,0) | color(0.22353,0.16078,0.28627)
+villager_head_5b437e_NightWizard1 = cone(0.408,0.17,0.31,segs=12,z0=1.68) | move(0,0,0) | color(0.35686,0.26275,0.49412)
+villager_head_8061a6_NightWizard2 = cone(0.184,0.035,0.21,segs=12,z0=1.98) | move(0.05,0,0) | color(0.50196,0.38039,0.65098)
+villager_head_efb955_NightWizard3 = cone(0.41,0.38,0.044,segs=12,z0=1.69) | move(0,0,0) | color(0.93725,0.72549,0.33333)
+villager_head_efb955_NightWizard4 = box(0.083,0.031,0.083) | bevel(all,0.008,1) | rot(0,45,0) | move(0,-0.39,1.742) | color(0.93725,0.72549,0.33333)
+villager_head_2b2736_NightWizard5 = box(0.04,0.017,0.04) | rot(0,45,0) | move(0,-0.41000000000000003,1.742) | color(0.16863,0.15294,0.21176)
