@@ -2,7 +2,7 @@
 
 [Current work](Concept%20Vault/Current%20handoff.md) · [Game guide](Concept%20Vault/Start%20Here.md) · [Runtime order](Concept%20Vault/Engineering/Runtime%20order.md) · [Build and install](Concept%20Vault/Verification.md)
 
-Open **Hearth Settlement.lnk** to play. Open **game/src/main.rs** to follow startup. Module declarations at the top map Rust names to disk paths. Search for `fn main()` and `add_systems` to see when code runs.
+Download the latest Windows build from [Releases](https://github.com/berningb/hearth/releases/latest). Open **Hearth Settlement.lnk** to play a local install. Open **game/src/main.rs** to follow startup. Module declarations at the top map Rust names to disk paths. Search for `fn main()` and `add_systems` to see when code runs.
 
 ## Where does this happen?
 
